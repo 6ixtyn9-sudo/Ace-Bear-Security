@@ -1,7 +1,7 @@
 # Ace Bear Security
 
 Public website for **Ace Bear Security** — trading name of **Ace Bear Group (Pty) Ltd**,
-a South African close protection and guarding company based in Carletonville, Gauteng.
+a Black-owned South African VIP close protection company (with a K9 unit) based in Carletonville, Gauteng.
 
 - CIPC registration: `2026 / 249509 / 07`
 - PSIRA registration: `No. 3033383`
@@ -26,11 +26,11 @@ These items need confirmed details from the business. Each is marked with an
 | # | Item | Where to change |
 |---|------|-----------------|
 | 1 | **Confirm the domain** (e.g. `acebearsecurity.co.za`) | Search `acebearsecurity.co.za` — in `index.html` (canonical, Open Graph, JSON-LD), `robots.txt`, `sitemap.xml`. Update all of them together. |
-| 2 | **Confirm the email address** | The visible address in the Contact section & footer of `index.html`, **and** `CONTACT_EMAIL` at the top of `js/main.js`. Keep both the same. |
-| 3 | **Add phone / WhatsApp number** | Contact section in `index.html` (marked `OWNER:`). Until then the site says "include your number and we will call you back", which is deliberate — no placeholder number is published. |
+| 2 | **Email address — pending (new business, landing page first)** | The business was only just formed, so there is no mailbox to publish yet. The placeholder `enquiries@acebearsecurity.co.za` is used in the form meanwhile.  The visible address in the Contact section & footer of `index.html`, **and** `CONTACT_EMAIL` at the top of `js/main.js`. Keep both the same. |
+| 3 | **Phone / WhatsApp number — not yet (owner confirmed)** | No number is published yet, by design. The site says "include your number in the form and we will call you back". Add the number in the Contact section of `index.html` (marked `OWNER:`) when the line is ready. |
 | 4 | **Connect the enquiry form properly** | See "Enquiry form" below. Out of the box it opens the visitor's email app addressed to the business. |
 | 5 | **Replace the duty photographs with your own** | The About gallery currently shows three personnel frames from news coverage of amaZulu royal ceremonies (see credits below) so visitors can *see* security personnel on duty — suited detail, palace entourage, amabutho guard of honour. They are placeholders showing the form of the work, **not** Ace Bear personnel or clients. Replace each file in `assets/img/` (same filenames) with Ace Bear's own assignment photographs — taken with the permission of the royal household / venue — as they become available. |
-| 6 | **Check every factual claim** | Services, coverage area, hours and the "armed duties" wording are written conservatively from the CIPC/PSIRA documents supplied. Edit anything that does not match how the business actually operates. |
+| 6 | **Check every factual claim** | Services (now centred on private VIP close protection at presidential-unit standard, plus K9 dog teams — kings/traditional leaders are one example clientele, not the only one), coverage area, hours and the "armed duties" wording are written conservatively. Confirm the K9 service scope (patrols/events/estates) matches the dogs and handlers you actually have. Edit anything that does not match how the business actually operates. |
 
 ### Privacy — deliberately not on the website
 
