@@ -33,7 +33,7 @@
       themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
       themeToggle.title = isDark ? "Light mode" : "Dark mode";
     }
-    if (themeMeta) themeMeta.setAttribute("content", isDark ? "#121711" : "#18231C");
+    if (themeMeta) themeMeta.setAttribute("content", isDark ? "#0b1728" : "#0f233c");
   }
   syncThemeToggle();
   if (themeToggle) {
