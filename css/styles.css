@@ -85,7 +85,9 @@ body {
 
 img { max-width: 100%; height: auto; display: block; }
 
-h1, h2, h3, h4 { margin: 0; font-weight: 600; line-height: 1.12; color: var(--heading); }
+h1, h2, h3, h4 { margin: 0; line-height: 1.12; color: var(--heading); }
+h1, h2 { font-weight: 700; text-wrap: balance; }
+h3, h4 { font-weight: 600; }
 p { margin: 0; }
 ul, ol { margin: 0; padding: 0; }
 a { color: var(--heading); }
@@ -168,8 +170,8 @@ input, textarea { caret-color: var(--accent); }
 .brand { display: inline-flex; align-items: center; gap: 13px; text-decoration: none; flex-shrink: 0; }
 .brand__mark { height: 46px; width: auto; }
 .brand__wordmark { display: flex; flex-direction: column; line-height: 1.05; }
-.brand__name { font-family: var(--font-display); font-size: 25px; font-weight: 700; color: var(--heading); letter-spacing: 0.02em; }
-.brand__sub { font-size: 11px; letter-spacing: 0.42em; text-transform: uppercase; color: var(--muted); margin-top: 2px; }
+.brand__name { font-family: "Archivo Black", var(--font-display); font-size: 25px; font-weight: 400; text-transform: uppercase; color: var(--heading); letter-spacing: 0.01em; line-height: 1; }
+.brand__sub { font-size: 11px; font-weight: 600; letter-spacing: 0.42em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
 
 .site-nav { display: flex; align-items: center; gap: clamp(18px, 2.6vw, 36px); }
 @media (max-width: 1180px) and (min-width: 921px) {
@@ -254,7 +256,7 @@ input, textarea { caret-color: var(--accent); }
   display: grid;
   grid-template-columns: 1.4fr 1fr;
   gap: 32px;
-  align-items: end;
+  align-items: start;
   max-width: none;
 }
 .section-head__index {
@@ -309,7 +311,7 @@ input, textarea { caret-color: var(--accent); }
 .hero__title {
   font-family: var(--font-display);
   font-size: clamp(3.4rem, 7.2vw, 6rem);
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.02;
   letter-spacing: -0.015em;
   margin-bottom: 30px;
@@ -492,7 +494,6 @@ input, textarea { caret-color: var(--accent); }
   text-align: center;
 }
 
-.about__copy .section-head { margin-bottom: 28px; }
 .about__lede {
   font-family: var(--font-display);
   font-size: clamp(1.35rem, 2vw, 1.6rem);
@@ -595,7 +596,6 @@ input, textarea { caret-color: var(--accent); }
   background: var(--navy-deep);
   color: #BFBFBF;
 }
-.section--coverage .section-head { margin-bottom: 26px; }
 .coverage__grid { max-width: 1020px; }
 .coverage__copy > p { color: #C4C4C4; max-width: 640px; margin-bottom: 36px; }
 .coverage__list {
@@ -611,7 +611,6 @@ input, textarea { caret-color: var(--accent); }
 
 /* ---------- Process ---------- */
 .section--process { background: var(--paper); }
-.section--process .section-head--split { align-items: start; }
 .process-steps {
   list-style: none;
   display: grid;
@@ -620,7 +619,7 @@ input, textarea { caret-color: var(--accent); }
   counter-reset: step;
 }
 .process-step {
-  border-top: 2px solid var(--navy);
+  border-top: 3px solid var(--navy);
   padding-top: 22px;
   position: relative;
   display: flex;
@@ -629,18 +628,20 @@ input, textarea { caret-color: var(--accent); }
 .process-step::before {
   content: "";
   position: absolute;
-  top: -6px; left: 0;
-  width: 10px; height: 10px;
+  top: -7px; left: 0;
+  width: 12px; height: 12px;
   border-radius: 50%;
-  background: var(--gold);
+  background: var(--gold-bright);
+  border: 2px solid var(--navy);
 }
 .process-step__number {
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 13px;
+  font-weight: 700;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 12px;
+  color: var(--heading);
+  margin-bottom: 14px;
 }
 .process-step h3 { font-size: 1.22rem; margin-bottom: 11px; line-height: 1.25; }
 .process-step p { color: var(--muted); font-size: 15.5px; }
@@ -656,7 +657,6 @@ input, textarea { caret-color: var(--accent); }
   gap: clamp(40px, 6vw, 84px);
   align-items: start;
 }
-.credentials__copy .section-head { margin-bottom: 24px; }
 .credentials__copy > p { color: var(--muted); margin-bottom: 18px; max-width: 540px; }
 .credentials__copy .btn { margin-top: 10px; }
 
@@ -852,7 +852,7 @@ input, textarea { caret-color: var(--accent); }
 /* Footer wordmark: text only (no illustrated bear in the footer).
    Libre Franklin 700 name over a wide-tracked SECURITY line. */
 .site-footer__wordmark { display: flex; flex-direction: column; margin-bottom: 22px; line-height: 1.1; }
-.site-footer__wordname { font-size: 30px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--white); }
+.site-footer__wordname { font-family: "Archivo Black", var(--font-display); font-size: 27px; font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase; color: var(--white); }
 .site-footer__wordsub { font-size: 11px; font-weight: 600; letter-spacing: 0.52em; text-transform: uppercase; color: var(--gold-bright); margin-top: 5px; }
 .site-footer__brand p { font-size: 15px; max-width: 320px; line-height: 1.65; }
 .site-footer__col h3 {

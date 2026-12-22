@@ -32,7 +32,7 @@ These items need confirmed details from the business. Each is marked with an
 | 2 | **Email address, still to create (TBC)** | The form is addressed to the placeholder `enquiries@absecurity.co.za`. Create that mailbox (or a forwarding rule to a mailbox you read) in GoDaddy under Email, then it works for real. The address appears in the Contact section & footer of `index.html`, **and** `CONTACT_EMAIL` at the top of `js/main.js`, keep both the same. |
 | 3 | **Phone / WhatsApp number, not yet (owner confirmed)** | No number is published yet, by design. The site says "include your number in the form and we will call you back". Add the number in the Contact section of `index.html` (marked `OWNER:`) when the line is ready. |
 | 4 | **Connect the enquiry form properly** | See "Enquiry form" below. Out of the box it opens the visitor's email app addressed to the business. |
-| 5 | **Replace the duty photographs with your own** | The About gallery shows three personnel frames (suited formation walk, K9 dog teams, event entrance officer, see credits below) so visitors can *see* security personnel on duty. They are placeholders showing the form of the work, **not** Ace Bear personnel. Replace each file in `assets/img/` (same filenames) with Ace Bear's own assignment photographs, taken with client/venue permission, as they become available. |
+| 5 | **Replace the illustrative duty frames with your own** | The About gallery shows three AI-generated illustrative frames (suited formation walk led by a woman operative, K9 handler at a gate at dusk, event entrance officer — see Photography note below) so visitors can *see* the form of the work. They are **not** Ace Bear personnel. Replace each file in `assets/img/` (same filenames; keep the `-640.jpg` phone-size derivatives in step) with Ace Bear's own assignment photographs, taken with client/venue permission, as they become available. |
 | 6 | **Check every factual claim** | Services (now centred on private VIP close protection at presidential-unit standard, plus K9 dog teams, kings/traditional leaders are one example clientele, not the only one), coverage area, hours and the "armed duties" wording are written conservatively. K9 scope was confirmed by the owner (22 Dec 2026): the dogs are a visible deterrent, Rottweilers and German Shepherds, handler-led. Edit anything that does not match how the business actually operates. |
 
 ### Privacy: deliberately not on the website
@@ -124,7 +124,7 @@ Upload the contents of this folder (everything except `.git/`) to the domain's
 | `css/styles.css` | Colours, type, layout. Brand colours are CSS variables at the top (`--navy`, `--paper`, `--gold`…) |
 | `js/main.js` | Mobile menu, FAQ accordion, scroll reveal, enquiry form. Page also works with JS switched off |
 | `assets/logo/` | Logo files in both colour versions, the bear mark, favicons. `ace-bear-original.jpg` (in `assets/brand/`) is the untouched uploaded artwork |
-| `assets/img/` | `personnel-1-suited-detail.jpg`, `personnel-2-k9-handlers.jpg`, `personnel-3-event-entrance.jpg` (About gallery, placeholder duty frames, see credits), `og-image.jpg` (social sharing image: bear emblem on navy) |
+| `assets/img/` | `personnel-1-suited-detail.jpg`, `personnel-2-k9-handlers.jpg`, `personnel-3-event-entrance.jpg` (About gallery, AI-generated illustrative duty frames plus `-640.jpg` phone-size derivatives — see Photography note below), `og-image.jpg` (social sharing image: bear emblem on navy) |
 | `404.html` | The "page not found" page |
 | `robots.txt`, `sitemap.xml`, `humans.txt` | Search-engine and housekeeping files |
 
@@ -157,26 +157,17 @@ python3 -m http.server 8000
 
 ---
 
-## Photography credits & rights: read before publishing commercially
+## Photography note
 
-The three About-gallery frames show security personnel on duty in South Africa,
-a suited close-protection formation, K9 dog teams, and an entrance officer on
-event duty. No royal or political figures appear in them (the previous set
-featuring the Zulu King and the President was removed at the owner's request,
-22 Dec 2026):
-
-| File | Subject | Source |
-|------|---------|--------|
-| `personnel-1-suited-detail.jpg` | Suited close-protection team in walking formation around a principal at a hotel forecourt (black & white) | IPS Bodyguard, "Close protection team structure and roles explained", ips-bodyguard.com |
-| `personnel-2-k9-handlers.jpg` | K9 handler in black with a seated German Shepherd at a gated entrance at dusk | Working Dog Central, "Private Security Dog Handlers" (workingdogcentral.com) |
-| `personnel-3-event-entrance.jpg` | Entrance officer (from behind, earpiece visible) watching guests arrive at a lit venue entrance at night | Bolwa Security Services, event security services, bolwasecurityservices.co.za |
-
-**Before commercial publication:** news photographs are copyrighted, and the people
-pictured are real and identifiable. Commercial use needs the rights holder's licence
-, and must never imply the personnel pictured are Ace Bear staff, or that any
-organisation pictured endorses Ace Bear Security. The planned
-end-state is Ace Bear's own assignment photography (with client/venue permission)
-replacing these files under the same filenames.
+The three About-gallery frames are **AI-generated illustrative images** created
+for this site (December 2026) to show the form of the work: a suited formation
+walk with a woman operative on the flank, a K9 handler with a seated German
+Shepherd at a gated entrance at dusk, and an entrance officer watching over
+guests arriving at a lit hotel entrance. They are not photographs of Ace Bear
+personnel, and no real, identifiable third party is depicted. The planned
+end-state is Ace Bear's own assignment photography (with client/venue
+permission) replacing these files under the same filenames, with the
+`-640.jpg` phone-size derivatives regenerated to match.
 
 ---
 
