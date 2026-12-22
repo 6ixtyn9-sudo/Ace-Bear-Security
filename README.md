@@ -1,2 +1,143 @@
-# Ace-Bear-Security
-Ace Bear Security repo
+# Ace Bear Security
+
+Public website for **Ace Bear Security** — trading name of **Ace Bear Group (Pty) Ltd**,
+a South African close protection and guarding company based in Carletonville, Gauteng.
+
+- CIPC registration: `2026 / 249509 / 07`
+- PSIRA registration: `No. 3033383`
+- Director: Nick Manyike
+
+The site is a plain, fast, hand-built static website: semantic HTML, one CSS file and
+one small JavaScript file. No framework, no build step, no database — so it can be
+hosted anywhere static files can be served (GitHub Pages, Netlify, Cloudflare Pages,
+or ordinary cPanel hosting) and edited by opening the files.
+
+**Design note:** the palette and type are drawn from the logo — deep navy `#0f233c`,
+warm paper, restrained brass, Cormorant Garamond display type with Libre Franklin text.
+The intention is an editorial, consultancy feel rather than a template look.
+
+---
+
+## Before go-live — the owner's checklist
+
+These items need confirmed details from the business. Each is marked with an
+`OWNER:` comment in the code so it can be found with a quick search.
+
+| # | Item | Where to change |
+|---|------|-----------------|
+| 1 | **Confirm the domain** (e.g. `acebearsecurity.co.za`) | Search `acebearsecurity.co.za` — in `index.html` (canonical, Open Graph, JSON-LD), `robots.txt`, `sitemap.xml`. Update all of them together. |
+| 2 | **Confirm the email address** | The visible address in the Contact section & footer of `index.html`, **and** `CONTACT_EMAIL` at the top of `js/main.js`. Keep both the same. |
+| 3 | **Add phone / WhatsApp number** | Contact section in `index.html` (marked `OWNER:`). Until then the site says "include your number and we will call you back", which is deliberate — no placeholder number is published. |
+| 4 | **Connect the enquiry form properly** | See "Enquiry form" below. Out of the box it opens the visitor's email app addressed to the business. |
+| 5 | **Replace placeholder photography** | `assets/img/operations.jpg` and `assets/img/johannesburg-sunset.jpg` are temporary representative images. Swap in your own team/site photographs when ready (keep the same filenames, or update the `<img>` tags in `index.html` and keep the captions honest). |
+| 6 | **Check every factual claim** | Services, coverage area, hours and the "armed duties" wording are written conservatively from the CIPC/PSIRA documents supplied. Edit anything that does not match how the business actually operates. |
+
+### Privacy — deliberately not on the website
+
+The company documents supplied contain personal information that a public website
+must **not** carry: the director's ID number, tax number and home street address.
+None of these appear anywhere in this repository's published files. Keep it that way —
+publish only the company registration number, PSIRA number, trading name and town,
+which is all a client needs to verify the business.
+
+---
+
+## Enquiry form
+
+`js/main.js` contains two clearly marked settings at the top:
+
+- `CONTACT_EMAIL` — where enquiries are addressed.
+- `FORM_ENDPOINT` — optional. Leave it blank and submitting the form opens the
+  visitor's email app with the enquiry pre-written (works on any host, nothing to
+  maintain). To receive enquiries silently instead:
+
+  1. Create a free form at [formspree.io](https://formspree.io) (or Netlify Forms /
+     your host's equivalent) and give it the site's domain/email.
+  2. Paste the endpoint URL into `FORM_ENDPOINT`.
+  3. The form then POSTs to that endpoint and shows a thank-you message on the page.
+     If the endpoint ever fails, the code falls back to the email-app method so an
+     enquiry is never silently lost.
+
+Nothing about the design changes when you switch — it is a one-line setting.
+
+---
+
+## Putting it live
+
+### Option A — GitHub Pages (free, no build step)
+
+1. Push this repository to GitHub.
+2. Repo **Settings → Pages → Build and deployment → Deploy from a branch**,
+   choose the branch and `/ (root)`.
+3. The site will be live at `https://<username>.github.io/Ace-Bear-Security/`.
+4. To use your own domain: in **Settings → Pages → Custom domain**, enter the domain,
+   then add these DNS records at your registrar/DNS host:
+
+   ```
+   # Apex domain (acebearsecurity.co.za) — A records:
+   185.199.108.153
+   185.199.109.153
+   185.199.110.153
+   185.199.111.153
+
+   # www subdomain — CNAME record:
+   www  →  <github-username>.github.io
+   ```
+
+   GitHub will issue the HTTPS certificate automatically once DNS resolves.
+   (If the registrar offers a "GitHub Pages" preset, that does the same thing.)
+
+### Option B — Any static host / cPanel
+
+Upload the contents of this folder (everything except `.git/`) to the domain's
+`public_html`. Nothing needs to be installed or compiled.
+
+### After the domain is live
+
+1. Update the domain everywhere (checklist item 1 above) and push.
+2. Submit `https://YOUR-DOMAIN/sitemap.xml` in Google Search Console and request
+   indexing of the homepage.
+3. Share the site with the short link, and check the preview when shared on
+   WhatsApp/Facebook — it should show the navy bear banner (`assets/img/og-image.jpg`).
+
+---
+
+## Editing the site
+
+| File | What it controls |
+|------|------------------|
+| `index.html` | All text, sections, services, FAQ, contact details, SEO/social tags |
+| `css/styles.css` | Colours, type, layout. Brand colours are CSS variables at the top (`--navy`, `--paper`, `--gold`…) |
+| `js/main.js` | Mobile menu, FAQ accordion, scroll reveal, enquiry form. Page also works with JS switched off |
+| `assets/logo/` | Logo files in both colour versions, the bear mark, favicons. `ace-bear-original.jpg` (in `assets/brand/`) is the untouched uploaded artwork |
+| `assets/img/` | `operations.jpg`, `johannesburg-sunset.jpg`, `og-image.jpg` (social sharing image) |
+| `404.html` | The "page not found" page |
+| `robots.txt`, `sitemap.xml`, `humans.txt` | Search-engine and housekeeping files |
+
+To change the logo later: replace `assets/brand/ace-bear-original.jpg` with the new
+artwork on white, re-run the transparency conversion (white → transparent, navy kept,
+gold eye kept), and drop the results over the PNGs in `assets/logo/` using the same
+filenames. Layout and colours in `css/styles.css` use the navy `#0f233c` sampled from
+the current logo — update `--navy` there if the brand colour ever changes.
+
+### Adding a service or a page section
+
+Services are repeating blocks in `index.html` (search `class="service reveal"`) —
+copy one block, change the number (`S.5`), title, description, bullet list and the
+`data-enquire` text, and add a matching `<option>` in the form's service dropdown.
+New sections follow the same pattern (`section-head` with an index number, then content).
+
+---
+
+## Local preview
+
+No tooling required — any static server works, for example:
+
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+---
+
+*Ace Bear Security · Ace Bear Group (Pty) Ltd · CIPC 2026/249509/07 · PSIRA No. 3033383 · Carletonville, Gauteng*
