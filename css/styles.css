@@ -172,6 +172,11 @@ input, textarea { caret-color: var(--accent); }
 .brand__sub { font-size: 11px; letter-spacing: 0.42em; text-transform: uppercase; color: var(--muted); margin-top: 2px; }
 
 .site-nav { display: flex; align-items: center; gap: clamp(18px, 2.6vw, 36px); }
+@media (max-width: 1180px) and (min-width: 921px) {
+  .site-nav { gap: 16px; }
+  .site-nav__list { gap: 16px; }
+  .site-nav__cta { padding-inline: 18px; }
+}
 .site-nav__list { display: flex; gap: clamp(16px, 2.2vw, 32px); list-style: none; }
 .site-nav__list a {
   text-decoration: none;
@@ -179,6 +184,7 @@ input, textarea { caret-color: var(--accent); }
   font-weight: 600;
   letter-spacing: 0.14em;
   word-spacing: -0.25em; /* cancels letter-spacing added to spaces (How we work) */
+  white-space: nowrap; /* keep HOW WE WORK on one line */
   text-transform: uppercase;
   color: var(--ink);
   padding-block: 6px;
@@ -255,6 +261,7 @@ input, textarea { caret-color: var(--accent); }
   font-family: var(--font-mono);
   font-size: 12px;
   letter-spacing: 0.22em;
+  white-space: nowrap;
   text-transform: uppercase;
   color: var(--accent);
   margin-bottom: 16px;
@@ -859,7 +866,7 @@ input, textarea { caret-color: var(--accent); }
 }
 .site-footer__col ul { list-style: none; }
 .site-footer__col li { margin-bottom: 11px; font-size: 15px; }
-.site-footer__col a { color: #BFBFBF; text-decoration: none; }
+.site-footer__col a { color: #BFBFBF; text-decoration: none; white-space: nowrap; }
 .site-footer__col a:hover { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
 .site-footer__company li { font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.02em; }
 
