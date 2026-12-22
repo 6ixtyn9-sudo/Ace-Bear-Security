@@ -188,6 +188,93 @@
     });
   });
 
+  /* ---------- Random link transitions ----------
+     In-page links play a randomly chosen wipe (never the same twice in a
+     row), cover, hold briefly with the destination name, then reveal at
+     the new section. Deliberate pace (~1.9s). Skipped entirely for
+     reduced-motion visitors, who keep the native anchor behaviour. */
+  var wipeEl = document.getElementById("pageWipe");
+  if (wipeEl && !reduceMotion) {
+    var wipePanels = wipeEl.querySelectorAll(".wp");
+    var wipeLabelEl = document.getElementById("wipeLabel");
+    var wipeModeEl = document.getElementById("wipeMode");
+    var WIPE_MODES = [
+      { id: "bars", name: "Bear Bars", stagger: [0, 70, 140, 210, 280] },
+      { id: "slash", name: "Claw Slash", stagger: [0, 90, 180, 270, 360] },
+      { id: "blinds", name: "Shutter Blinds", stagger: [0, 60, 120, 180, 240] },
+      { id: "iris", name: "Bear Iris", stagger: [0, 0, 0, 0, 0] },
+      { id: "bar", name: "Power Bar", stagger: [0, 0, 0, 0, 90] },
+      { id: "stack", name: "Shuffle Stack", stagger: null }
+    ];
+    var lastWipeMode = -1;
+    var wiping = false;
+    function pickWipeMode() {
+      var i;
+      do { i = Math.floor(Math.random() * WIPE_MODES.length); } while (i === lastWipeMode);
+      lastWipeMode = i;
+      return WIPE_MODES[i];
+    }
+    function shuffledStagger() {
+      var a = [0, 80, 160, 240, 320];
+      for (var i = a.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = a[i]; a[i] = a[j]; a[j] = t;
+      }
+      return a;
+    }
+    function setWipeDelays(arr) {
+      wipePanels.forEach(function (p, idx) { p.style.transitionDelay = (arr[idx] || 0) + "ms"; });
+    }
+    function playWipe(label, clientX, clientY, land) {
+      if (wiping) return;
+      wiping = true;
+      var mode = pickWipeMode();
+      wipeEl.className = "page-wipe mode-" + mode.id;
+      wipeEl.style.setProperty("--ix", (clientX || window.innerWidth / 2) + "px");
+      wipeEl.style.setProperty("--iy", (clientY || window.innerHeight / 2) + "px");
+      if (wipeLabelEl) wipeLabelEl.textContent = label || "Ace Bear";
+      if (wipeModeEl) wipeModeEl.textContent = "Transition · " + mode.name;
+      void wipeEl.offsetWidth;
+      wipeEl.classList.add("on");
+      setWipeDelays(mode.stagger || shuffledStagger());
+      requestAnimationFrame(function () { wipeEl.classList.add("cover"); });
+      setTimeout(function () { land(); }, 820);
+      setTimeout(function () {
+        wipeEl.classList.remove("cover");
+        setWipeDelays((mode.stagger || shuffledStagger()).slice().reverse());
+        wipeEl.classList.add("leave");
+      }, 980);
+      setTimeout(function () {
+        wipeEl.classList.remove("on", "leave", "cover");
+        wipePanels.forEach(function (p) { p.style.transitionDelay = "0ms"; });
+        wiping = false;
+      }, 1950);
+    }
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      if (link.classList.contains("skip-link")) return;
+      link.addEventListener("click", function (event) {
+        var hash = link.getAttribute("href");
+        if (!hash || hash === "#") return;
+        var target = document.querySelector(hash);
+        if (!target) return;
+        event.preventDefault();
+        var mobileNav = document.getElementById("site-nav");
+        if (mobileNav) mobileNav.classList.remove("is-open");
+        var navToggleBtn = document.querySelector(".nav-toggle");
+        if (navToggleBtn) navToggleBtn.setAttribute("aria-expanded", "false");
+        var label = (link.textContent || "").replace(/\s+/g, " ").trim().slice(0, 26);
+        playWipe(label, event.clientX, event.clientY, function () {
+          var root = document.documentElement;
+          root.classList.add("wipe-jump");
+          target.scrollIntoView({ behavior: "auto", block: "start" });
+          if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+          target.focus({ preventScroll: true });
+          requestAnimationFrame(function () { root.classList.remove("wipe-jump"); });
+        });
+      });
+    });
+  }
+
   /* ---------- Enquiry form ---------- */
   var form = document.getElementById("enquiry-form");
   var status = document.getElementById("form-status");
