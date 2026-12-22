@@ -1,6 +1,6 @@
 # Ace Bear Security — robots.txt
-# OWNER: update the Sitemap URL below once the domain is confirmed.
+# Domain: absecurity.co.za (confirmed)
 User-agent: *
 Allow: /
 
-Sitemap: https://www.acebearsecurity.co.za/sitemap.xml
+Sitemap: https://absecurity.co.za/sitemap.xml

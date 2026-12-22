@@ -25,8 +25,8 @@ These items need confirmed details from the business. Each is marked with an
 
 | # | Item | Where to change |
 |---|------|-----------------|
-| 1 | **Confirm the domain** (e.g. `acebearsecurity.co.za`) | Search `acebearsecurity.co.za` — in `index.html` (canonical, Open Graph, JSON-LD), `robots.txt`, `sitemap.xml`. Update all of them together. |
-| 2 | **Email address — pending (new business, landing page first)** | The business was only just formed, so there is no mailbox to publish yet. The placeholder `enquiries@acebearsecurity.co.za` is used in the form meanwhile.  The visible address in the Contact section & footer of `index.html`, **and** `CONTACT_EMAIL` at the top of `js/main.js`. Keep both the same. |
+| 1 | **Domain — confirmed: `absecurity.co.za` (GoDaddy)** | Canonical, Open Graph, JSON-LD, `robots.txt`, `sitemap.xml`, the enquiry email and the `CNAME` file were all updated to `absecurity.co.za` on 22 Dec 2026. DNS steps for GoDaddy are under "Putting it live" below. |
+| 2 | **Email address — still to create (TBC)** | The form is addressed to the placeholder `enquiries@absecurity.co.za`. Create that mailbox (or a forwarding rule to a mailbox you read) in GoDaddy under Email, then it works for real. The address appears in the Contact section & footer of `index.html`, **and** `CONTACT_EMAIL` at the top of `js/main.js` — keep both the same. |
 | 3 | **Phone / WhatsApp number — not yet (owner confirmed)** | No number is published yet, by design. The site says "include your number in the form and we will call you back". Add the number in the Contact section of `index.html` (marked `OWNER:`) when the line is ready. |
 | 4 | **Connect the enquiry form properly** | See "Enquiry form" below. Out of the box it opens the visitor's email app addressed to the business. |
 | 5 | **Replace the duty photographs with your own** | The About gallery currently shows three personnel frames from news coverage of amaZulu royal ceremonies (see credits below) so visitors can *see* security personnel on duty — suited detail, palace entourage, amabutho guard of honour. They are placeholders showing the form of the work, **not** Ace Bear personnel or clients. Replace each file in `assets/img/` (same filenames) with Ace Bear's own assignment photographs — taken with the permission of the royal household / venue — as they become available. |
@@ -64,28 +64,38 @@ Nothing about the design changes when you switch — it is a one-line setting.
 
 ## Putting it live
 
-### Option A — GitHub Pages (free, no build step)
+### Option A — GitHub Pages + GoDaddy DNS (free) — the chosen route
 
-1. Push this repository to GitHub.
-2. Repo **Settings → Pages → Build and deployment → Deploy from a branch**,
-   choose the branch and `/ (root)`.
-3. The site will be live at `https://<username>.github.io/Ace-Bear-Security/`.
-4. To use your own domain: in **Settings → Pages → Custom domain**, enter the domain,
-   then add these DNS records at your registrar/DNS host:
+The domain is **absecurity.co.za**, registered at GoDaddy. The site is hosted free
+on GitHub Pages; GoDaddy only holds the domain and its DNS records. Do **not** buy
+GoDaddy WordPress/hosting plans for this — the site is already built.
 
-   ```
-   # Apex domain (acebearsecurity.co.za) — A records:
-   185.199.108.153
-   185.199.109.153
-   185.199.110.153
-   185.199.111.153
+**Step 1 — GitHub (repo owner, ~1 minute):**
+1. Repo **Settings → Pages → Build and deployment → Deploy from a branch**,
+   choose `main` and `/ (root)`, Save.
+2. In the same **Settings → Pages** screen, **Custom domain**: enter
+   `absecurity.co.za`, Save. (A `CNAME` file containing the domain is already in
+   this repo.) GitHub may show a DNS-check warning until Step 2 propagates — that
+   is expected; re-check after DNS saves.
 
-   # www subdomain — CNAME record:
-   www  →  <github-username>.github.io
-   ```
+**Step 2 — GoDaddy DNS (domain control panel → `absecurity.co.za` → DNS / Manage DNS):**
+1. **Delete every existing `A` record with Name `@`** (these are GoDaddy's parking /
+   "Coming Soon" addresses — leaving any of them can keep the placeholder page alive).
+2. **Add four `A` records**, Name `@`, TTL 1 hour:
+   `185.199.108.153` · `185.199.109.153` · `185.199.110.153` · `185.199.111.153`
+3. **`www` record:** edit the existing `CNAME` named `www` (or add one) → Value
+   `6ixtyn9-sudo.github.io`, TTL 1 hour.
+4. **Leave `MX` and `TXT` records alone** — they belong to email / verification.
+   Optional but recommended, add four `AAAA` records Name `@`:
+   `2606:50c0:8000::153` · `2606:50c0:8001::153` · `2606:50c0:8002::153` · `2606:50c0:8003::153`
+5. Save. Propagation usually takes minutes, sometimes a few hours.
 
-   GitHub will issue the HTTPS certificate automatically once DNS resolves.
-   (If the registrar offers a "GitHub Pages" preset, that does the same thing.)
+**Step 3 — HTTPS:** once GitHub's DNS check passes it provisions a certificate
+automatically (minutes to a few hours). Then tick **Enforce HTTPS** in
+Settings → Pages. `www.absecurity.co.za` redirects to the apex automatically.
+
+Without Step 1 the site is live at `https://6ixtyn9-sudo.github.io/Ace-Bear-Security/`
+once Pages is on; with both steps it answers at `https://absecurity.co.za/`.
 
 ### Option B — Any static host / cPanel
 
@@ -94,8 +104,9 @@ Upload the contents of this folder (everything except `.git/`) to the domain's
 
 ### After the domain is live
 
-1. Update the domain everywhere (checklist item 1 above) and push.
-2. Submit `https://YOUR-DOMAIN/sitemap.xml` in Google Search Console and request
+1. Confirm absecurity.co.za loads the site (not GoDaddy's Coming Soon page), then
+   tick **Enforce HTTPS** once GitHub offers it.
+2. Submit `https://absecurity.co.za/sitemap.xml` in Google Search Console and request
    indexing of the homepage.
 3. Share the site with the short link, and check the preview when shared on
    WhatsApp/Facebook — it should show the navy bear banner (`assets/img/og-image.jpg`).
