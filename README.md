@@ -14,7 +14,9 @@ or ordinary cPanel hosting) and edited by opening the files.
 
 **Design note:** the website palette is monochrome — Nardo gray `#8C8C8C` with white,
 black and shades of gray between. The navy logo with its orange eye is the only
-colour, kept as supplied. Cormorant Garamond display type with Libre Franklin text.
+colour, kept as supplied. Contrast is tuned below maximum glare (comfortable
+AAA-range grays) and honours the visitor's `prefers-contrast` and `forced-colors`
+accessibility settings. Cormorant Garamond display type with Libre Franklin text.
 The intention is an editorial, consultancy feel rather than a template look.
 
 ---
