@@ -14,7 +14,7 @@
 (function () {
   "use strict";
 
-  var CONTACT_EMAIL = "enquiries@acebearsecurity.co.za";
+  var CONTACT_EMAIL = "enquiries@absecurity.co.za";
   var FORM_ENDPOINT = ""; // e.g. "https://formspree.io/f/xxxxxxxx"
 
   document.documentElement.classList.add("js");
