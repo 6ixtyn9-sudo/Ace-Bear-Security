@@ -171,30 +171,6 @@ input, textarea { caret-color: var(--accent); }
 .brand__mark { height: 46px; width: auto; }
 .brand__wordmark { display: flex; flex-direction: column; line-height: 1.05; }
 .brand__name { font-family: "Archivo Black", var(--font-display); font-size: 25px; font-weight: 400; text-transform: uppercase; color: var(--heading); letter-spacing: 0.01em; line-height: 1; }
-.brand__name { transition: color 0.8s ease; }
-/* Dynamic brand colours (light theme): ACE BEAR wordmark matches the rotating bear. */
-html[data-theme="light"][data-dyn="0"] .brand__name { color: #0E233C; }
-html[data-theme="light"][data-dyn="1"] .brand__name { color: #4E0E1C; }
-html[data-theme="light"][data-dyn="2"] .brand__name { color: #083028; }
-html[data-theme="light"][data-dyn="3"] .brand__name { color: #2A0E52; }
-[data-dyn-bear] { transition: opacity 0.35s ease; }
-/* Dynamic visibility in BOTH themes: hero panel tints deep per stage so the
-   rotation reads at a glance even when the bear itself is white (dark mode). */
-.hero__panel { transition: background-color 1.2s ease; }
-html[data-dyn="0"] .hero__panel { background-color: #141414; }
-html[data-dyn="1"] .hero__panel { background-color: #2E0A13; }
-html[data-dyn="2"] .hero__panel { background-color: #06231C; }
-html[data-dyn="3"] .hero__panel { background-color: #1B0B38; }
-/* Dark-mode header: the spade lights up in the stage's bright accent. */
-html[data-theme="dark"][data-dyn="0"] .brand__name .word-spade { color: #F2A93B; }
-html[data-theme="dark"][data-dyn="1"] .brand__name .word-spade { color: #FF7A94; }
-html[data-theme="dark"][data-dyn="2"] .brand__name .word-spade { color: #3FE3A8; }
-html[data-theme="dark"][data-dyn="3"] .brand__name .word-spade { color: #B388FF; }
-/* Footer sits on black in both themes: spade accents rotate there too. */
-html[data-dyn="0"] .site-footer__wordname .word-spade { color: #F2A93B; }
-html[data-dyn="1"] .site-footer__wordname .word-spade { color: #FF7A94; }
-html[data-dyn="2"] .site-footer__wordname .word-spade { color: #3FE3A8; }
-html[data-dyn="3"] .site-footer__wordname .word-spade { color: #B388FF; }
 /* Ace of Spades: the fancy ACE separator inside the wordmark (header + footer). */
 .word-spade { display: inline-block; line-height: 0; margin-inline: 0.05em; }
 .word-spade svg { width: 0.56em; height: 0.66em; fill: currentColor; vertical-align: -0.02em; }
