@@ -112,7 +112,7 @@ Upload the contents of this folder (everything except `.git/`) to the domain's
 2. Submit `https://absecurity.co.za/sitemap.xml` in Google Search Console and request
    indexing of the homepage.
 3. Share the site with the short link, and check the preview when shared on
-   WhatsApp/Facebook, it should show the black bear banner (`assets/img/og-image.jpg`).
+   WhatsApp/Facebook, it should show the navy bear banner (`assets/img/og-image.jpg`).
 
 ---
 
@@ -124,7 +124,7 @@ Upload the contents of this folder (everything except `.git/`) to the domain's
 | `css/styles.css` | Colours, type, layout. Brand colours are CSS variables at the top (`--navy`, `--paper`, `--gold`…) |
 | `js/main.js` | Mobile menu, FAQ accordion, scroll reveal, enquiry form. Page also works with JS switched off |
 | `assets/logo/` | Logo files in both colour versions, the bear mark, favicons. `ace-bear-original.jpg` (in `assets/brand/`) is the untouched uploaded artwork |
-| `assets/img/` | `personnel-1-suited-detail.jpg`, `personnel-2-k9-handlers.jpg`, `personnel-3-event-entrance.jpg` (About gallery, AI-generated illustrative duty frames plus `-640.jpg` phone-size derivatives — see Photography note below), `og-image.jpg` (social sharing image: white bear emblem on black) |
+| `assets/img/` | `personnel-1-suited-detail.jpg`, `personnel-2-k9-handlers.jpg`, `personnel-3-event-entrance.jpg` (About gallery, AI-generated illustrative duty frames plus `-640.jpg` phone-size derivatives — see Photography note below), `og-image.jpg` (social sharing image: bear emblem on navy) |
 | `404.html` | The "page not found" page |
 | `robots.txt`, `sitemap.xml`, `humans.txt` | Search-engine and housekeeping files |
 
