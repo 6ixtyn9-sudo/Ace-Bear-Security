@@ -41,10 +41,10 @@
   --paper: #101010;
   --paper-deep: #171717;
   --white: #1E1E1E;
-  --ink: #EDEDED;
+  --ink: #D6D6D6;
   --muted: #B0B0B0;
   --line: rgba(237, 237, 237, 0.18);
-  --heading: #F5F5F5;
+  --heading: #DCDCDC;
   --accent: #C9C9C9;
   --header-bg: rgba(16, 16, 16, 0.92);
   --shadow-card: 0 24px 60px rgba(0, 0, 0, 0.5);
@@ -88,10 +88,10 @@ ul, ol { margin: 0; padding: 0; }
 a { color: var(--heading); }
 button, input, select, textarea { font: inherit; color: inherit; }
 
-::selection { background: var(--navy); color: #F5F5F5; }
+::selection { background: var(--gold); color: #111111; }
 
 :focus-visible {
-  outline: 2px solid var(--heading);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 
@@ -263,7 +263,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .section-head h2 em { font-style: italic; font-weight: 500; }
 .section-head__intro { color: var(--muted); font-size: 16.5px; max-width: 420px; justify-self: end; }
-.section-head--light h2 { color: #F5F5F5; }
+.section-head--light h2 { color: #E4E4E4; }
 .section-head--light h2 em { color: var(--gold-bright); }
 
 .eyebrow {
@@ -750,7 +750,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   color: var(--gold-bright);
   margin-bottom: 6px;
 }
-.contact-details dd { margin: 0; color: #F5F5F5; font-size: 16px; }
+.contact-details dd { margin: 0; color: #E4E4E4; font-size: 16px; }
 .contact-details a { color: #F5F5F5; text-decoration-color: var(--gold); text-underline-offset: 4px; }
 .contact-details a:hover { color: var(--gold-bright); }
 
@@ -889,7 +889,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .scroll-progress span {
   display: block;
   height: 100%;
-  background: linear-gradient(90deg, var(--heading), var(--gold));
+  background: linear-gradient(90deg, var(--accent), var(--gold));
   transform: scaleX(0);
   transform-origin: left;
   will-change: transform;
