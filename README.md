@@ -29,7 +29,7 @@ These items need confirmed details from the business. Each is marked with an
 | 2 | **Confirm the email address** | The visible address in the Contact section & footer of `index.html`, **and** `CONTACT_EMAIL` at the top of `js/main.js`. Keep both the same. |
 | 3 | **Add phone / WhatsApp number** | Contact section in `index.html` (marked `OWNER:`). Until then the site says "include your number and we will call you back", which is deliberate — no placeholder number is published. |
 | 4 | **Connect the enquiry form properly** | See "Enquiry form" below. Out of the box it opens the visitor's email app addressed to the business. |
-| 5 | **Replace placeholder photography** | `assets/img/operations.jpg` and `assets/img/johannesburg-sunset.jpg` are temporary representative images. Swap in your own team/site photographs when ready (keep the same filenames, or update the `<img>` tags in `index.html` and keep the captions honest). |
+| 5 | **Photography (optional)** | The site deliberately uses **no stock photography** — typography, the bear emblem and the facts card carry it. When you have your own team/site photographs you are proud of, add them to `assets/img/` and place them in the About section. Until then, nothing generic is published. |
 | 6 | **Check every factual claim** | Services, coverage area, hours and the "armed duties" wording are written conservatively from the CIPC/PSIRA documents supplied. Edit anything that does not match how the business actually operates. |
 
 ### Privacy — deliberately not on the website
@@ -110,7 +110,7 @@ Upload the contents of this folder (everything except `.git/`) to the domain's
 | `css/styles.css` | Colours, type, layout. Brand colours are CSS variables at the top (`--navy`, `--paper`, `--gold`…) |
 | `js/main.js` | Mobile menu, FAQ accordion, scroll reveal, enquiry form. Page also works with JS switched off |
 | `assets/logo/` | Logo files in both colour versions, the bear mark, favicons. `ace-bear-original.jpg` (in `assets/brand/`) is the untouched uploaded artwork |
-| `assets/img/` | `operations.jpg`, `johannesburg-sunset.jpg`, `og-image.jpg` (social sharing image) |
+| `assets/img/` | `og-image.jpg` (social sharing image: bear emblem on navy). No stock photos are used on the site. |
 | `404.html` | The "page not found" page |
 | `robots.txt`, `sitemap.xml`, `humans.txt` | Search-engine and housekeeping files |
 
