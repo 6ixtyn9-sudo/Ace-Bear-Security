@@ -181,13 +181,3 @@ replacing these files under the same filenames.
 ---
 
 *Ace Bear Security · Ace Bear Group (Pty) Ltd · CIPC 2026/249509/07 · PSIRA No. 3033383 · Carletonville, Gauteng*
-
----
-
-## ACE POWER update (22 Dec 2026)
-
-- **Header wordmark:** “Ace Bear” is now set in **Archivo Black, uppercase** — fat, fancy and minimalist, with `SECURITY` light and widely tracked beneath it. Weight contrast is the power signal. (Archivo Black is loaded from Google Fonts alongside Libre Franklin; SIL OFL.)
-- **Footer logo:** `assets/logo/ace-bear-logo-white.png` (and the dark `ace-bear-logo.png` referenced in structured data) now use the fat stacked ACE POWER lockup in single-colour mono, keeping the site’s monochrome palette. The original spade-A artwork is kept in git history.
-- **How we work alignment:** step titles are locked to exactly two lines on multi-column layouts (`css/styles.css`, `.process-step h3`), so all four paragraphs start on the same baseline.
-- **Link transitions:** in-page links now play a **random** wipe on every click — Bear Bars, Claw Slash, Shutter Blinds, Bear Iris, Power Bar or Shuffle Stack, never the same twice in a row — at a deliberate ~1.9 s pace, showing the destination name mid-wipe. Reduced-motion visitors keep native anchor behaviour.
-- **Bear logo set:** the `logo/` folder holds the Lacoste-style side-profile bear marks (solid/outline, SVG + PNG, dark + white), stitched `.dst`/`.pes` embroidery files, polo mockups, the ACE POWER lockup set (`logo/power/`, incl. gold-bar print variants), and a before/after board at `logo/power/previews/before-after-ace.png`.
