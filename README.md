@@ -12,8 +12,9 @@ one small JavaScript file. No framework, no build step, no database — so it ca
 hosted anywhere static files can be served (GitHub Pages, Netlify, Cloudflare Pages,
 or ordinary cPanel hosting) and edited by opening the files.
 
-**Design note:** the palette and type are drawn from the logo — deep navy `#0f233c`,
-warm paper, restrained brass, Cormorant Garamond display type with Libre Franklin text.
+**Design note:** the website palette is monochrome — Nardo gray `#8C8C8C` with white,
+black and shades of gray between. The navy logo with its orange eye is the only
+colour, kept as supplied. Cormorant Garamond display type with Libre Franklin text.
 The intention is an editorial, consultancy feel rather than a template look.
 
 ---
@@ -127,9 +128,10 @@ Upload the contents of this folder (everything except `.git/`) to the domain's
 
 To change the logo later: replace `assets/brand/ace-bear-original.jpg` with the new
 artwork on white, re-run the transparency conversion (white → transparent, navy kept,
-gold eye kept), and drop the results over the PNGs in `assets/logo/` using the same
-filenames. Layout and colours in `css/styles.css` use the navy `#0f233c` sampled from
-the current logo — update `--navy` there if the brand colour ever changes.
+orange eye kept), and drop the results over the PNGs in `assets/logo/` using the same
+filenames. Website colours in `css/styles.css` are grayscale (the `--navy`/`--gold` variable
+names are legacy — their values are now black/gray tones); the logo artwork itself
+remains navy `#0f233c` with the orange eye.
 
 ### Adding a service or a page section
 
