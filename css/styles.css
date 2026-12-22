@@ -178,6 +178,7 @@ input, textarea { caret-color: var(--accent); }
   font-size: 12.5px;
   font-weight: 600;
   letter-spacing: 0.14em;
+  word-spacing: -0.25em; /* cancels letter-spacing added to spaces (How we work) */
   text-transform: uppercase;
   color: var(--ink);
   padding-block: 6px;
@@ -603,6 +604,7 @@ input, textarea { caret-color: var(--accent); }
 
 /* ---------- Process ---------- */
 .section--process { background: var(--paper); }
+.section--process .section-head--split { align-items: start; }
 .process-steps {
   list-style: none;
   display: grid;
@@ -614,6 +616,8 @@ input, textarea { caret-color: var(--accent); }
   border-top: 2px solid var(--navy);
   padding-top: 22px;
   position: relative;
+  display: flex;
+  flex-direction: column;
 }
 .process-step::before {
   content: "";
@@ -631,8 +635,11 @@ input, textarea { caret-color: var(--accent); }
   color: var(--accent);
   margin-bottom: 12px;
 }
-.process-step h3 { font-size: 1.22rem; margin-bottom: 11px; }
+.process-step h3 { font-size: 1.22rem; margin-bottom: 11px; line-height: 1.25; }
 .process-step p { color: var(--muted); font-size: 15.5px; }
+@media (min-width: 641px) {
+  .process-step h3 { min-height: 2.5em; }
+}
 
 /* ---------- Credentials ---------- */
 .section--credentials { background: var(--white); border-block: 1px solid var(--line); }
