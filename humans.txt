@@ -1,0 +1,21 @@
+# humanstxt.org
+
+/* TEAM */
+
+Director: Nick Manyike
+Company: Ace Bear Group (Pty) Ltd
+Trading as: Ace Bear Security
+Location: Carletonville, Gauteng, South Africa
+
+/* SITE */
+
+Last update: 2026/12/22
+Language: English (South Africa)
+Doctype: HTML5
+Standards: Semantic HTML, modern CSS, progressively enhanced JavaScript
+Fonts: Cormorant Garamond, Libre Franklin (Google Fonts)
+
+/* NOTE */
+
+Built by hand, in small steps, as the business grows.
+Personal details from company documents are deliberately not published here.
