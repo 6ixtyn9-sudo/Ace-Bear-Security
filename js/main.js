@@ -276,3 +276,41 @@
     setStatus("Your email app should open with the enquiry ready to send to " + CONTACT_EMAIL + ". If nothing opens, please email us directly.", "success");
   });
 })();
+
+/* Dynamic brand bears: colour + glowing eye rotate together, one colour at a time
+   (navy/gold -> burgundy/rose -> racing green/emerald -> royal purple/violet).
+   Spade wordmark follows via currentColor. Reduced-motion visitors keep navy/gold. */
+(() => {
+  const LIGHT = [
+    "assets/logo/bear-dyn-navy.png",
+    "assets/logo/bear-dyn-burgundy.png",
+    "assets/logo/bear-dyn-green.png",
+    "assets/logo/bear-dyn-purple.png"
+  ];
+  const WHITE = [
+    "assets/logo/bear-dyn-white-gold.png",
+    "assets/logo/bear-dyn-white-rose.png",
+    "assets/logo/bear-dyn-white-emerald.png",
+    "assets/logo/bear-dyn-white-violet.png"
+  ];
+  const bears = document.querySelectorAll("[data-dyn-bear]");
+  if (!bears.length) return;
+  LIGHT.concat(WHITE).forEach((src) => { const i = new Image(); i.src = src; });
+  let idx = 0;
+  function apply(n) {
+    idx = n;
+    document.documentElement.dataset.dyn = String(n);
+    bears.forEach((img) => {
+      const src = (img.dataset.dynBear === "white" ? WHITE : LIGHT)[n];
+      if (img.getAttribute("src") === src) return;
+      img.style.opacity = "0";
+      setTimeout(() => {
+        if (img.getAttribute("src") !== src) img.src = src;
+        img.style.opacity = "";
+      }, 350);
+    });
+  }
+  apply(0);
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  setInterval(() => { if (!document.hidden) apply((idx + 1) % 4); }, 4000);
+})();
