@@ -168,7 +168,7 @@ featuring the Zulu King and the President was removed at the owner's request,
 | File | Subject | Source |
 |------|---------|--------|
 | `personnel-1-suited-detail.jpg` | Suited close-protection team in walking formation around a principal at a hotel forecourt (black & white) | IPS Bodyguard, "Close protection team structure and roles explained", ips-bodyguard.com |
-| `personnel-2-k9-handlers.jpg` | Three uniformed K9 handlers walking their dogs (Rottweiler at centre) | IOL / African News Agency (ANA), Durban Metro Police K9 handlers reporting |
+| `personnel-2-k9-handlers.jpg` | K9 handler in black with a seated German Shepherd at a gated entrance at dusk | Working Dog Central, "Private Security Dog Handlers" (workingdogcentral.com) |
 | `personnel-3-event-entrance.jpg` | Entrance officer (from behind, earpiece visible) watching guests arrive at a lit venue entrance at night | Bolwa Security Services, event security services, bolwasecurityservices.co.za |
 
 **Before commercial publication:** news photographs are copyrighted, and the people
