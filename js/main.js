@@ -23,6 +23,47 @@
   var yearEl = document.getElementById("current-year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
+  /* ---------- Theme: light / eye-friendly dark (choice remembered) ---------- */
+  var themeToggle = document.getElementById("theme-toggle");
+  var themeMeta = document.querySelector('meta[name="theme-color"]');
+  function syncThemeToggle() {
+    var isDark = document.documentElement.dataset.theme === "dark";
+    if (themeToggle) {
+      themeToggle.setAttribute("aria-pressed", String(isDark));
+      themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+      themeToggle.title = isDark ? "Light mode" : "Dark mode";
+    }
+    if (themeMeta) themeMeta.setAttribute("content", isDark ? "#0b1728" : "#0f233c");
+  }
+  syncThemeToggle();
+  if (themeToggle) {
+    themeToggle.addEventListener("click", function () {
+      var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      document.documentElement.dataset.theme = next;
+      try { localStorage.setItem("acebear-theme", next); } catch (e) { /* private mode */ }
+      syncThemeToggle();
+    });
+  }
+  // Follow the visitor's OS setting until they make their own choice.
+  var schemeQuery = window.matchMedia("(prefers-color-scheme: dark)");
+  function onSchemeChange(event) {
+    var saved = null;
+    try { saved = localStorage.getItem("acebear-theme"); } catch (e) { /* ignore */ }
+    if (!saved) {
+      document.documentElement.dataset.theme = event.matches ? "dark" : "light";
+      syncThemeToggle();
+    }
+  }
+  if (schemeQuery.addEventListener) schemeQuery.addEventListener("change", onSchemeChange);
+  else if (schemeQuery.addListener) schemeQuery.addListener(onSchemeChange);
+  // Enable smooth colour transitions only after the first paint, so the
+  // initial theme never flashes or animates on page load.
+  requestAnimationFrame(function () {
+    requestAnimationFrame(function () {
+      document.documentElement.classList.add("theme-ready");
+    });
+  });
+
   /* ---------- Mobile navigation ---------- */
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.getElementById("site-nav");
@@ -47,6 +88,28 @@
       }
     });
   }
+
+  /* ---------- Header state + reading progress (rAF-throttled) ---------- */
+  var siteHeader = document.querySelector(".site-header");
+  var progressBar = document.getElementById("scroll-progress-bar");
+  var scrollTicking = false;
+  function onScroll() {
+    var y = window.scrollY || window.pageYOffset || 0;
+    if (siteHeader) siteHeader.classList.toggle("scrolled", y > 60);
+    if (progressBar) {
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      var ratio = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
+      progressBar.style.transform = "scaleX(" + ratio + ")";
+    }
+    scrollTicking = false;
+  }
+  window.addEventListener("scroll", function () {
+    if (!scrollTicking) {
+      scrollTicking = true;
+      requestAnimationFrame(onScroll);
+    }
+  }, { passive: true });
+  onScroll();
 
   /* ---------- Reveal on scroll (subtle, respects reduced motion) ---------- */
   var revealEls = document.querySelectorAll(".reveal");
@@ -77,12 +140,37 @@
       faqButtons.forEach(function (other) {
         other.setAttribute("aria-expanded", "false");
         var otherPanel = document.getElementById(other.getAttribute("aria-controls"));
-        if (otherPanel) otherPanel.hidden = true;
+        if (otherPanel) otherPanel.classList.remove("is-open");
       });
       button.setAttribute("aria-expanded", String(!isOpen));
-      panel.hidden = isOpen;
+      panel.classList.toggle("is-open", !isOpen);
     });
   });
+
+  // Open the first answer by default so visitors see what lives here.
+  if (faqButtons.length) {
+    faqButtons[0].setAttribute("aria-expanded", "true");
+    var firstPanel = document.getElementById(faqButtons[0].getAttribute("aria-controls"));
+    if (firstPanel) firstPanel.classList.add("is-open");
+  }
+
+  /* ---------- Mobile action bar: tuck away over the form & footer ---------- */
+  var actionBar = document.getElementById("mobile-action-bar");
+  if (actionBar && "IntersectionObserver" in window) {
+    var barZones = [document.getElementById("contact"), document.querySelector(".site-footer")]
+      .filter(Boolean)
+      .map(function (el, i) { return { el: el, key: el.id || ("zone-" + i), visible: false }; });
+    var barObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        barZones.forEach(function (zone) {
+          if (zone.el === entry.target) zone.visible = entry.isIntersecting;
+        });
+      });
+      var anyVisible = barZones.some(function (zone) { return zone.visible; });
+      actionBar.classList.toggle("is-hidden", anyVisible);
+    }, { threshold: 0.08 });
+    barZones.forEach(function (zone) { barObserver.observe(zone.el); });
+  }
 
   /* ---------- Pre-select a service when an "Enquire" link is clicked ---------- */
   var serviceSelect = document.getElementById("field-service");
