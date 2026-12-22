@@ -168,8 +168,10 @@ input, textarea { caret-color: var(--accent); }
 .brand { display: inline-flex; align-items: center; gap: 13px; text-decoration: none; flex-shrink: 0; }
 .brand__mark { height: 46px; width: auto; }
 .brand__wordmark { display: flex; flex-direction: column; line-height: 1.05; }
-.brand__name { font-family: var(--font-display); font-size: 25px; font-weight: 700; color: var(--heading); letter-spacing: 0.02em; }
-.brand__sub { font-size: 11px; letter-spacing: 0.42em; text-transform: uppercase; color: var(--muted); margin-top: 2px; }
+/* ACE POWER wordmark: Archivo Black, uppercase — fat, fancy, minimalist.
+   SECURITY stays light and widely tracked beneath it (weight contrast = the signal). */
+.brand__name { font-family: "Archivo Black", var(--font-display); font-size: 26px; font-weight: 400; text-transform: uppercase; color: var(--heading); letter-spacing: 0.01em; line-height: 1; }
+.brand__sub { font-size: 11px; font-weight: 600; letter-spacing: 0.42em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
 
 .site-nav { display: flex; align-items: center; gap: clamp(18px, 2.6vw, 36px); }
 .site-nav__list { display: flex; gap: clamp(16px, 2.2vw, 32px); list-style: none; }
@@ -614,6 +616,8 @@ input, textarea { caret-color: var(--accent); }
   border-top: 2px solid var(--navy);
   padding-top: 22px;
   position: relative;
+  display: flex;
+  flex-direction: column;
 }
 .process-step::before {
   content: "";
@@ -631,8 +635,13 @@ input, textarea { caret-color: var(--accent); }
   color: var(--accent);
   margin-bottom: 12px;
 }
-.process-step h3 { font-size: 1.22rem; margin-bottom: 11px; }
+.process-step h3 { font-size: 1.22rem; margin-bottom: 11px; line-height: 1.25; }
 .process-step p { color: var(--muted); font-size: 15.5px; }
+/* Alignment lock: in multi-column layouts every step title occupies exactly
+   two lines, so all four paragraphs start on the same baseline. */
+@media (min-width: 641px) {
+  .process-step h3 { min-height: 2.5em; }
+}
 
 /* ---------- Credentials ---------- */
 .section--credentials { background: var(--white); border-block: 1px solid var(--line); }
@@ -1117,3 +1126,38 @@ html.theme-ready .mobile-action-bar {
   :focus-visible { outline: 3px solid Highlight; }
   .theme-toggle, .nav-toggle { color: CanvasText; border-color: CanvasText; }
 }
+
+/* ---------- Random link transition wipe ----------
+   Clicking an in-page link plays a randomly chosen wipe (never the same
+   twice in a row) at a deliberate, unhurried pace, then lands. */
+html.wipe-jump { scroll-behavior: auto !important; }
+.page-wipe { position: fixed; inset: 0; z-index: 400; display: flex; visibility: hidden; pointer-events: none; }
+.page-wipe.on { visibility: visible; }
+.page-wipe .wp { flex: 1; background: var(--navy); transform: scaleY(0); transform-origin: bottom; transition: transform 0.55s var(--ease); }
+.page-wipe .wp--silver { background: var(--gold-bright); }
+.page-wipe.cover .wp { transform: scaleY(1); }
+.page-wipe.leave .wp { transform-origin: top; transform: scaleY(0); }
+.page-wipe.mode-slash .wp { margin: 0 -34px; transform: translateX(-135%) skewX(-14deg); transform-origin: center; }
+.page-wipe.mode-slash.cover .wp { transform: translateX(0) skewX(-14deg); }
+.page-wipe.mode-slash.leave .wp { transform: translateX(135%) skewX(-14deg); }
+.page-wipe.mode-blinds, .page-wipe.mode-stack { flex-direction: column; }
+.page-wipe.mode-blinds .wp { transform-origin: top; }
+.page-wipe.mode-blinds.leave .wp { transform-origin: bottom; }
+.page-wipe.mode-stack .wp { transform: scaleX(0); transform-origin: left; }
+.page-wipe.mode-stack.cover .wp { transform: scaleX(1); }
+.page-wipe.mode-stack.leave .wp { transform-origin: right; transform: scaleX(0); }
+.page-wipe.mode-bar .wp { transform: translateX(-103%); transform-origin: center; }
+.page-wipe.mode-bar.cover .wp { transform: translateX(0); }
+.page-wipe.mode-bar.leave .wp { transform: translateX(103%); }
+.wipe-iris { display: none; position: absolute; inset: 0; background: var(--navy); clip-path: circle(0px at var(--ix, 50%) var(--iy, 50%)); transition: clip-path 0.7s var(--ease); }
+.page-wipe.mode-iris .wp { display: none; }
+.page-wipe.mode-iris .wipe-iris { display: block; }
+.page-wipe.mode-iris.cover .wipe-iris { clip-path: circle(150% at var(--ix, 50%) var(--iy, 50%)); }
+.page-wipe.mode-iris.leave .wipe-iris { clip-path: circle(0px at var(--ix, 50%) var(--iy, 50%)); }
+.wipe-mark { position: absolute; inset: 0; z-index: 3; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; opacity: 0; transform: translateY(14px) scale(0.96); transition: opacity 0.4s var(--ease) 0.18s, transform 0.4s var(--ease) 0.18s; text-align: center; padding: 0 20px; }
+.page-wipe.cover .wipe-mark { opacity: 1; transform: none; }
+.page-wipe.leave .wipe-mark { opacity: 0; transform: translateY(-10px) scale(0.98); transition: opacity 0.25s, transform 0.25s; }
+.wipe-mark img { width: 150px; height: auto; }
+.wipe-label { font-family: var(--font-display); font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--white); font-size: clamp(18px, 3vw, 28px); }
+.wipe-mode { font-size: 11px; font-weight: 600; letter-spacing: 0.34em; text-transform: uppercase; color: var(--gold-bright); }
+@media print { .page-wipe { display: none !important; } }
