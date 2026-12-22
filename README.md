@@ -29,7 +29,7 @@ These items need confirmed details from the business. Each is marked with an
 | 2 | **Email address — still to create (TBC)** | The form is addressed to the placeholder `enquiries@absecurity.co.za`. Create that mailbox (or a forwarding rule to a mailbox you read) in GoDaddy under Email, then it works for real. The address appears in the Contact section & footer of `index.html`, **and** `CONTACT_EMAIL` at the top of `js/main.js` — keep both the same. |
 | 3 | **Phone / WhatsApp number — not yet (owner confirmed)** | No number is published yet, by design. The site says "include your number in the form and we will call you back". Add the number in the Contact section of `index.html` (marked `OWNER:`) when the line is ready. |
 | 4 | **Connect the enquiry form properly** | See "Enquiry form" below. Out of the box it opens the visitor's email app addressed to the business. |
-| 5 | **Replace the duty photographs with your own** | The About gallery currently shows three personnel frames from news coverage of amaZulu royal ceremonies (see credits below) so visitors can *see* security personnel on duty — suited detail, palace entourage, amabutho guard of honour. They are placeholders showing the form of the work, **not** Ace Bear personnel or clients. Replace each file in `assets/img/` (same filenames) with Ace Bear's own assignment photographs — taken with the permission of the royal household / venue — as they become available. |
+| 5 | **Replace the duty photographs with your own** | The About gallery shows three personnel frames (suited formation walk, K9 dog teams, event entrance officer — see credits below) so visitors can *see* security personnel on duty. They are placeholders showing the form of the work, **not** Ace Bear personnel. Replace each file in `assets/img/` (same filenames) with Ace Bear's own assignment photographs — taken with client/venue permission — as they become available. |
 | 6 | **Check every factual claim** | Services (now centred on private VIP close protection at presidential-unit standard, plus K9 dog teams — kings/traditional leaders are one example clientele, not the only one), coverage area, hours and the "armed duties" wording are written conservatively. K9 scope was confirmed by the owner (22 Dec 2026): the dogs are a visible deterrent — Rottweilers and German Shepherds, handler-led. Edit anything that does not match how the business actually operates. |
 
 ### Privacy — deliberately not on the website
@@ -121,7 +121,7 @@ Upload the contents of this folder (everything except `.git/`) to the domain's
 | `css/styles.css` | Colours, type, layout. Brand colours are CSS variables at the top (`--navy`, `--paper`, `--gold`…) |
 | `js/main.js` | Mobile menu, FAQ accordion, scroll reveal, enquiry form. Page also works with JS switched off |
 | `assets/logo/` | Logo files in both colour versions, the bear mark, favicons. `ace-bear-original.jpg` (in `assets/brand/`) is the untouched uploaded artwork |
-| `assets/img/` | `personnel-1-suited-detail.jpg`, `personnel-2-palace-detail.jpg`, `personnel-3-amabutho-escort.jpg` (About gallery — placeholder duty frames, see credits), `og-image.jpg` (social sharing image: bear emblem on navy) |
+| `assets/img/` | `personnel-1-suited-detail.jpg`, `personnel-2-k9-handlers.jpg`, `personnel-3-event-entrance.jpg` (About gallery — placeholder duty frames, see credits), `og-image.jpg` (social sharing image: bear emblem on navy) |
 | `404.html` | The "page not found" page |
 | `robots.txt`, `sitemap.xml`, `humans.txt` | Search-engine and housekeeping files |
 
@@ -155,21 +155,23 @@ python3 -m http.server 8000
 
 ## Photography credits & rights — read before publishing commercially
 
-The three About-gallery frames are published news photographs of real amaZulu royal
-ceremonies, used to show Ace Bear's intended form of duty (suited close-protection
-detail, palace entourage security, amabutho guard of honour):
+The three About-gallery frames show security personnel on duty in South Africa —
+a suited close-protection formation, K9 dog teams, and an entrance officer on
+event duty. No royal or political figures appear in them (the previous set
+featuring the Zulu King and the President was removed at the owner's request,
+22 Dec 2026):
 
 | File | Subject | Source |
 |------|---------|--------|
-| `personnel-1-suited-detail.jpg` | King Misuzulu kaZwelithini with President Cyril Ramaphosa, suited security officers on the flank | Daily Sun / SNL24, "King Misuzulu seeks urgent help after bodyguard reduction" (Feb 2025) — snl24.com |
-| `personnel-2-palace-detail.jpg` | The King in feathered regalia with spear; suited security personnel close behind | IOL / African News Agency (ANA), photo Bongani Mbatha — "Security beefed up around Zulu royal family members" (Jan 2023) |
-| `personnel-3-amabutho-escort.jpg` | The King centred, flanked by amabutho regiments with shields and spears, KwaKhangelamankengane Royal Palace, Nongoma | Associated Press (AP), Aug 2022 coronation coverage |
+| `personnel-1-suited-detail.jpg` | Suited close-protection team in walking formation around a principal at a hotel forecourt (black & white) | IPS Bodyguard, "Close protection team structure and roles explained" — ips-bodyguard.com |
+| `personnel-2-k9-handlers.jpg` | Three uniformed K9 handlers walking their dogs (Rottweiler at centre) | IOL / African News Agency (ANA) — Durban Metro Police K9 handlers reporting |
+| `personnel-3-event-entrance.jpg` | Entrance officer (from behind, earpiece visible) watching guests arrive at a lit venue entrance at night | Bolwa Security Services, event security services — bolwasecurityservices.co.za |
 
 **Before commercial publication:** news photographs are copyrighted, and the people
 pictured are real and identifiable. Commercial use needs the rights holder's licence
-— and must never imply the King, the President, or any royal household is an Ace Bear
-client or endorser unless that is true and permission has been given. The planned
-end-state is Ace Bear's own assignment photography (with household/venue permission)
+— and must never imply the personnel pictured are Ace Bear staff, or that any
+organisation pictured endorses Ace Bear Security. The planned
+end-state is Ace Bear's own assignment photography (with client/venue permission)
 replacing these files under the same filenames.
 
 ---
