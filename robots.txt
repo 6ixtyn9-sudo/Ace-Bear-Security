@@ -1,4 +1,4 @@
-# Ace Bear Security — robots.txt
+# Ace Bear Security: robots.txt
 # Domain: absecurity.co.za (confirmed)
 User-agent: *
 Allow: /
