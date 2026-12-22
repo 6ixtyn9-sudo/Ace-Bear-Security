@@ -1,8 +1,8 @@
 /* ============================================================
-   ACE BEAR SECURITY — front-end behaviour
+   ACE BEAR SECURITY: front-end behaviour
    Progressive enhancement only: the page works fully without JS.
 
-   OWNER — before launch, set these two values:
+   OWNER: before launch, set these two values:
      1. CONTACT_EMAIL below (must match the address in index.html)
      2. FORM_ENDPOINT (optional). Leave blank and the form opens the
         visitor's email app addressed to CONTACT_EMAIL. To receive
@@ -136,7 +136,7 @@
     if (!panel) return;
     button.addEventListener("click", function () {
       var isOpen = button.getAttribute("aria-expanded") === "true";
-      // Close the others — one answer at a time reads better and is calmer.
+      // Close the others: one answer at a time reads better and is calmer.
       faqButtons.forEach(function (other) {
         other.setAttribute("aria-expanded", "false");
         var otherPanel = document.getElementById(other.getAttribute("aria-controls"));
@@ -223,7 +223,7 @@
       return;
     }
     if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      setStatus("That email address does not look complete — please check it, or leave it blank.", "error");
+      setStatus("That email address does not look complete. Please check it, or leave it blank.", "error");
       document.getElementById("field-email")?.focus();
       return;
     }
@@ -240,10 +240,10 @@
       "Enquiry:",
       message,
       "",
-      "— Sent from the Ace Bear Security website enquiry form."
+      "Sent from the Ace Bear Security website enquiry form."
     ].filter(Boolean);
 
-    var subject = "Confidential enquiry — " + service.replace(/&amp;/g, "&") + " (" + name + ")";
+    var subject = "Confidential enquiry: " + service.replace(/&amp;/g, "&") + " (" + name + ")";
 
     if (FORM_ENDPOINT) {
       setStatus("Sending…", "");
@@ -255,7 +255,7 @@
       }).then(function (response) {
         if (response.ok) {
           form.reset();
-          setStatus("Thank you, " + name.split(" ")[0] + ". Your enquiry has been sent — the director will reply shortly.", "success");
+          setStatus("Thank you, " + name.split(" ")[0] + ". Your enquiry has been sent. The director will reply shortly.", "success");
         } else {
           throw new Error("Submission failed");
         }
