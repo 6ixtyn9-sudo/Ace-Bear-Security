@@ -24,17 +24,18 @@
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
 
-  /* ---------- Bear eye glow drift (subtle, boss's request) ----------
-     The artwork eye stays static gold; a soft overlay glow slowly drifts
-     gold -> green -> red at random intervals (easy to miss at first glance).
-     The day/night toggle triggers a gentle flare + new colour.
-     Reduced-motion visitors keep the static original eye. */
-  var EYE_COLOURS = ["#C9A227", "#3E9B4F", "#B5372A"]; // yellow, green, red
-  var eyeCurrent = "#B09437"; // the original gold
+  /* ---------- Bear eye glow: security-transit flashing (boss's request) ----------
+     The artwork's gold eye stays visible; a soft halo around it alternates
+     red/blue like emergency lights in transit. Slow enough to be comfortable
+     (one flip ~0.75s with a fade, never a hard strobe), paused while the tab
+     is hidden, and off entirely for reduced-motion visitors (static gold).
+     The day/night toggle flips the colour with a gentle flare. */
+  var EYE_FLASH = ["#E0342B", "#2E6BFF"]; // red, blue
+  var eyeIndex = 0;
   var eyeReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function eyeSet(colour, pulse) {
-    eyeCurrent = colour;
-    document.documentElement.style.setProperty("--eye-core", colour);
+  function eyeShowNext(pulse) {
+    document.documentElement.style.setProperty("--eye-core", EYE_FLASH[eyeIndex]);
+    eyeIndex = 1 - eyeIndex;
     if (pulse && !eyeReduced) {
       var glows = document.querySelectorAll(".eye-glow");
       glows.forEach(function (g) { g.classList.add("eye-glow--pulse"); });
@@ -43,19 +44,18 @@
       }, 900);
     }
   }
-  function eyeRandom() {
-    var next = eyeCurrent;
-    while (next === eyeCurrent) next = EYE_COLOURS[(Math.random() * EYE_COLOURS.length) | 0];
-    return next;
-  }
-  function eyeKick() { if (!eyeReduced) eyeSet(eyeRandom(), true); }
+  function eyeKick() { if (!eyeReduced) eyeShowNext(true); }
   if (!eyeReduced) {
-    (function eyeLoop() {
-      setTimeout(function () {
-        if (!document.hidden) eyeSet(eyeRandom(), false);
-        eyeLoop();
-      }, 9000 + Math.random() * 7000);
-    })();
+    // brief beat of the original gold first, then the flashing starts
+    setTimeout(function () {
+      eyeShowNext(false);
+      (function eyeLoop() {
+        setTimeout(function () {
+          if (!document.hidden) eyeShowNext(false);
+          eyeLoop();
+        }, 750);
+      })();
+    }, 1200);
   }
 
   /* ---------- Theme: light / eye-friendly dark (choice remembered) ---------- */
