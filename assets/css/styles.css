@@ -472,7 +472,7 @@ input, textarea { caret-color: var(--accent); }
   position: sticky;
   top: 120px;
 }
-.about__facts-mark { width: min(280px, 80%); margin: 0 auto 26px; }
+.about__facts-mark { width: min(320px, 88%); margin: 0 auto 26px; }
 .about__facts-list { margin: 0; }
 .about__facts-list > div {
   display: flex;
