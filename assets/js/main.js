@@ -86,18 +86,8 @@
       eyeKick(); // boss's trigger: day/night switch flares the eye glow
     });
   }
-  // Follow the visitor's OS setting until they make their own choice.
-  var schemeQuery = window.matchMedia("(prefers-color-scheme: dark)");
-  function onSchemeChange(event) {
-    var saved = null;
-    try { saved = localStorage.getItem("acebear-theme"); } catch (e) { /* ignore */ }
-    if (!saved) {
-      document.documentElement.dataset.theme = event.matches ? "dark" : "light";
-      syncThemeToggle();
-    }
-  }
-  if (schemeQuery.addEventListener) schemeQuery.addEventListener("change", onSchemeChange);
-  else if (schemeQuery.addListener) schemeQuery.addListener(onSchemeChange);
+  // No OS following: first-time visitors get the light theme (blue bear);
+  // the toggle above is the only way the theme changes, and it is remembered.
   // Enable smooth colour transitions only after the first paint, so the
   // initial theme never flashes or animates on page load.
   requestAnimationFrame(function () {
