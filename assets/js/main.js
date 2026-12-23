@@ -24,8 +24,8 @@
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
 
-  /* ---------- Bear eye glow: security-transit flashing (boss's request) ----------
-     The artwork's gold eye stays visible; a soft halo around it alternates
+  /* ---------- Bear eye colour: security-transit flashing (boss's request) ----------
+     The artwork's gold eye shape itself recolours (no halo/oval); it alternates
      red/blue like emergency lights in transit. Slow enough to be comfortable
      (one flip ~0.75s with a fade, never a hard strobe), paused while the tab
      is hidden, and off entirely for reduced-motion visitors (static gold).
@@ -37,10 +37,10 @@
     document.documentElement.style.setProperty("--eye-core", EYE_FLASH[eyeIndex]);
     eyeIndex = 1 - eyeIndex;
     if (pulse && !eyeReduced) {
-      var glows = document.querySelectorAll(".eye-glow");
-      glows.forEach(function (g) { g.classList.add("eye-glow--pulse"); });
+      var glows = document.querySelectorAll(".eye-tint");
+      glows.forEach(function (g) { g.classList.add("eye-tint--pulse"); });
       setTimeout(function () {
-        glows.forEach(function (g) { g.classList.remove("eye-glow--pulse"); });
+        glows.forEach(function (g) { g.classList.remove("eye-tint--pulse"); });
       }, 900);
     }
   }

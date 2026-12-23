@@ -190,7 +190,7 @@ input, textarea { caret-color: var(--accent); }
   mask-position: -0.8871em -5.2159em;
 }
 /* Bear eye glow overlay (boss's subtle entertainment): soft glow over the
-   artwork's gold eye (halo around it, eye itself left visible), colour via --eye-core (see main.js).
+   artwork's gold eye (the eye shape itself recolours, no halo), colour via --eye-core (see main.js).
    Static gold in the artwork remains the no-JS / reduced-motion fallback. */
 @property --eye-core { syntax: "<color>"; inherits: true; initial-value: #B09437; }
 html { --eye-core: #B09437; transition: --eye-core 0.35s ease; }
@@ -198,20 +198,19 @@ html { --eye-core: #B09437; transition: --eye-core 0.35s ease; }
 .brand__markwrap { flex: none; }
 .about__markwrap { width: min(320px, 88%); margin: 0 auto 26px; }
 .site-footer__logowrap { width: min(180px, 100%); margin-bottom: 22px; }
-.eye-glow {
-  position: absolute; z-index: 2; pointer-events: none;
-  transform: translate(-50%, -50%);
-  border-radius: 999px; aspect-ratio: 1.9 / 1; opacity: 0.85;
-  background: radial-gradient(ellipse at center, color-mix(in srgb, var(--eye-core) 45%, transparent) 0%, color-mix(in srgb, var(--eye-core) 55%, transparent) 34%, var(--eye-core) 55%, transparent 76%);
-  transition: opacity 0.5s ease, filter 0.5s ease;
+/* The eye itself changes colour: an SVG cut from the original artwork's eye
+   shape sits exactly over the painted eye (no halo, no oval). */
+.eye-tint {
+  position: absolute; z-index: 2; pointer-events: none; overflow: visible;
+  transition: filter 0.5s ease;
 }
-.eye-glow--mark { left: 88.1%; top: 20.2%; width: 7.2%; }
-.eye-glow--lockup { left: 88.2%; top: 14.2%; width: 6.0%; }
-[data-theme="dark"] .eye-glow { opacity: 1; }
-.eye-glow--pulse { filter: brightness(1.5) saturate(1.25); }
+.eye-tint path { fill: var(--eye-core); }
+.eye-tint--mark { left: 86.89%; top: 19.44%; width: 2.67%; aspect-ratio: 24 / 10; }
+.eye-tint--lockup { left: 86.92%; top: 13.63%; width: 2.67%; aspect-ratio: 32 / 13; }
+.eye-tint--pulse { filter: brightness(1.35) saturate(1.2); }
 @media (prefers-reduced-motion: reduce) {
   html { transition: none; }
-  .eye-glow { transition: none; }
+  .eye-tint { transition: none; }
 }
 .brand__sub { font-size: 11px; font-weight: 600; letter-spacing: 0.42em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
 
