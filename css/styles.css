@@ -823,6 +823,7 @@ input, textarea { caret-color: var(--accent); }
   transition: border-color 0.3s var(--ease);
 }
 .form-field textarea { resize: vertical; min-height: 110px; line-height: 1.55; }
+.form-field select { padding-right: 26px; }
 .form-field input:hover,
 .form-field select:hover,
 .form-field textarea:hover { border-bottom-color: var(--muted); }
@@ -1047,10 +1048,11 @@ html.theme-ready .site-header {
   body { font-size: 16px; }
   .utility-bar__inner { flex-direction: column; gap: 2px; align-items: flex-start; }
   .utility-bar__right { text-align: left; }
-  .service { grid-template-columns: 1fr; gap: 14px; }
-  .service__number { padding-top: 0; }
-  .service__enquire { grid-column: auto; }
-  .service__includes { padding-top: 0; }
+  .service { grid-template-columns: 40px 1fr; gap: 12px 14px; }
+  .service__number { padding-top: 5px; }
+  .service__body { grid-column: 2; }
+  .service__includes { grid-column: 2; padding-top: 0; }
+  .service__enquire { grid-column: 2; justify-self: start; }
   .form-row { grid-template-columns: 1fr; }
   .process-steps { grid-template-columns: 1fr; }
   .site-footer__grid { grid-template-columns: 1fr; }
@@ -1080,7 +1082,7 @@ html.theme-ready .site-header {
   z-index: 110;
   display: none;
   gap: 10px;
-  padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
   background: var(--header-bg);
   border-top: 1px solid var(--line);
   backdrop-filter: blur(10px);
@@ -1091,7 +1093,8 @@ html.theme-ready .mobile-action-bar {
   transition: background-color 0.45s ease, border-color 0.45s ease, transform 0.35s var(--ease);
 }
 .mobile-action-bar.is-hidden { transform: translateY(110%); }
-.mobile-action-bar__btn { flex: 1 1 0; min-height: 48px; }
+.mobile-action-bar__btn { flex: 1 1 0; min-width: 0; min-height: 48px; padding-inline: 10px; font-size: 12px; letter-spacing: 0.08em; }
+.mobile-action-bar .btn--ghost { background: var(--white); }
 
 @media (max-width: 640px) {
   .mobile-action-bar { display: flex; }

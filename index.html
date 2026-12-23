@@ -53,7 +53,7 @@
       document.documentElement.dataset.theme = savedTheme || (prefersDark ? "dark" : "light");
     } catch (e) { document.documentElement.dataset.theme = "light"; }
   </script>
-  <link rel="stylesheet" href="css/styles.css?v=12">
+  <link rel="stylesheet" href="css/styles.css?v=13">
   <noscript><style>.faq-item__panel { grid-template-rows: 1fr !important; } .js .reveal { opacity: 1; transform: none; }</style></noscript>
   <link rel="preload" as="image" href="assets/logo/ace-bear-mark-white.png">
 
@@ -750,7 +750,7 @@
 
   <!-- Mobile sticky action bar (phones only, CSS-controlled) -->
   <div class="mobile-action-bar" id="mobile-action-bar">
-    <a class="btn btn--navy mobile-action-bar__btn" href="#contact">Confidential enquiry</a>
+    <a class="btn btn--navy mobile-action-bar__btn" href="#contact" aria-label="Confidential enquiry">Enquire</a>
     <a class="btn btn--ghost mobile-action-bar__btn" href="#services">Services</a>
   </div>
 
