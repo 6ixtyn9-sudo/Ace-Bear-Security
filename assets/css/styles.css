@@ -189,6 +189,30 @@ input, textarea { caret-color: var(--accent); }
   -webkit-mask-position: -0.8871em -5.2159em;
   mask-position: -0.8871em -5.2159em;
 }
+/* Bear eye glow overlay (boss's subtle entertainment): soft glow over the
+   artwork's gold eye, colour drifts slowly at random via --eye-core (see main.js).
+   Static gold in the artwork remains the no-JS / reduced-motion fallback. */
+@property --eye-core { syntax: "<color>"; inherits: true; initial-value: #B09437; }
+html { --eye-core: #B09437; transition: --eye-core 1.4s ease; }
+.eye-wrap { position: relative; display: block; line-height: 0; }
+.brand__markwrap { flex: none; }
+.about__markwrap { width: min(320px, 88%); margin: 0 auto 26px; }
+.site-footer__logowrap { width: min(180px, 100%); margin-bottom: 22px; }
+.eye-glow {
+  position: absolute; z-index: 2; pointer-events: none;
+  transform: translate(-50%, -50%);
+  border-radius: 999px; aspect-ratio: 2.1 / 1; opacity: 0.85;
+  background: radial-gradient(ellipse at center, var(--eye-core) 0%, var(--eye-core) 52%, transparent 74%);
+  transition: opacity 0.5s ease, filter 0.5s ease;
+}
+.eye-glow--mark { left: 88.1%; top: 20.2%; width: 5.6%; }
+.eye-glow--lockup { left: 88.2%; top: 14.2%; width: 4.6%; }
+[data-theme="dark"] .eye-glow { opacity: 1; }
+.eye-glow--pulse { filter: brightness(1.5) saturate(1.25); }
+@media (prefers-reduced-motion: reduce) {
+  html { transition: none; }
+  .eye-glow { transition: none; }
+}
 .brand__sub { font-size: 11px; font-weight: 600; letter-spacing: 0.42em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
 
 .site-nav { display: flex; align-items: center; gap: clamp(18px, 2.6vw, 36px); }
@@ -490,7 +514,7 @@ input, textarea { caret-color: var(--accent); }
   position: sticky;
   top: 120px;
 }
-.about__facts-mark { width: min(320px, 88%); margin: 0 auto 26px; }
+.about__facts-mark { width: 100%; }
 .about__facts-list { margin: 0; }
 .about__facts-list > div {
   display: flex;
@@ -870,7 +894,7 @@ input, textarea { caret-color: var(--accent); }
 }
 /* Footer wordmark: text only (no illustrated bear in the footer).
    Libre Franklin 700 name over a wide-tracked SECURITY line. */
-.site-footer__logo { width: min(180px, 100%); height: auto; margin-bottom: 22px; }
+.site-footer__logo { width: 100%; height: auto; }
 .site-footer__brand p { font-size: 15px; max-width: 320px; line-height: 1.65; }
 .site-footer__col h3 {
   font-family: var(--font-mono);
