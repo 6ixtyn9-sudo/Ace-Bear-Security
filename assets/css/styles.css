@@ -171,6 +171,7 @@ input, textarea { caret-color: var(--accent); }
 .brand__mark { height: 46px; width: auto; }
 .brand__wordmark { display: flex; flex-direction: column; line-height: 1.05; }
 .brand__name { font-family: "Archivo Black", var(--font-display); font-size: 25px; font-weight: 400; text-transform: uppercase; color: var(--heading); letter-spacing: 0.01em; line-height: 1; }
+.brand__ace { height: 0.72em; width: auto; margin-right: 0.03em; vertical-align: baseline; }
 .brand__sub { font-size: 11px; font-weight: 600; letter-spacing: 0.42em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
 
 .site-nav { display: flex; align-items: center; gap: clamp(18px, 2.6vw, 36px); }
@@ -852,9 +853,7 @@ input, textarea { caret-color: var(--accent); }
 }
 /* Footer wordmark: text only (no illustrated bear in the footer).
    Libre Franklin 700 name over a wide-tracked SECURITY line. */
-.site-footer__wordmark { display: flex; flex-direction: column; margin-bottom: 22px; line-height: 1.1; }
-.site-footer__wordname { font-family: "Archivo Black", var(--font-display); font-size: 27px; font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase; color: var(--white); }
-.site-footer__wordsub { font-size: 11px; font-weight: 600; letter-spacing: 0.52em; text-transform: uppercase; color: var(--gold-bright); margin-top: 5px; }
+.site-footer__logo { width: min(180px, 100%); height: auto; margin-bottom: 22px; }
 .site-footer__brand p { font-size: 15px; max-width: 320px; line-height: 1.65; }
 .site-footer__col h3 {
   font-family: var(--font-mono);
