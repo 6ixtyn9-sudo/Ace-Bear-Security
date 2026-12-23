@@ -180,8 +180,8 @@ input, textarea { caret-color: var(--accent); }
   background: currentColor;
   /* Ace taken directly from the original lockup artwork (same file as hero/About/footer),
      clipped to the spade at x133-235 y782-889 of the 1200x1005 lockup, coloured like the wordmark text */
-  -webkit-mask-image: url("../logo/ace-bear-logo.png");
-  mask-image: url("../logo/ace-bear-logo.png");
+  -webkit-mask-image: url("../logo/ace-bear-logo.png?v=2");
+  mask-image: url("../logo/ace-bear-logo.png?v=2");
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
   -webkit-mask-size: 8.0039em 6.7033em;
