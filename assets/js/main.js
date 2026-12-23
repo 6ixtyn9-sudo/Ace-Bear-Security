@@ -24,38 +24,43 @@
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
 
-  /* ---------- Bear eye colour: security-transit flashing (boss's request) ----------
-     The artwork's gold eye shape itself recolours (no halo/oval); it alternates
-     red/blue like emergency lights in transit. Slow enough to be comfortable
-     (one flip ~0.75s with a fade, never a hard strobe), paused while the tab
-     is hidden, and off entirely for reduced-motion visitors (static gold).
-     The day/night toggle flips the colour with a gentle flare. */
-  var EYE_FLASH = ["#E0342B", "#2E6BFF"]; // red, blue
-  var eyeIndex = 0;
+  /* ---------- Bear eye: emergency-light flashing (boss's request) ----------
+     The eye shape itself strobes like transit emergency lights: double-flash
+     bursts alternating red / blue with dark gaps between (the baked gold eye
+     shows through in the gaps). One slow beat of gold on load, then flashing.
+     Paused while the tab is hidden; completely off for reduced-motion
+     visitors (static gold eye). Day/night toggle restarts the pattern at a
+     red burst with a gentle flare. */
+  var EYE_RED = "#FF2D20", EYE_BLUE = "#2B6BFF", EYE_OFF = "rgba(0,0,0,0)";
+  var eyeSteps = [
+    [EYE_RED, 140], [EYE_OFF, 160], [EYE_RED, 140], [EYE_OFF, 400],
+    [EYE_BLUE, 140], [EYE_OFF, 160], [EYE_BLUE, 140], [EYE_OFF, 400]
+  ];
+  var eyeStep = 0;
   var eyeReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function eyeShowNext(pulse) {
-    document.documentElement.style.setProperty("--eye-core", EYE_FLASH[eyeIndex]);
-    eyeIndex = 1 - eyeIndex;
-    if (pulse && !eyeReduced) {
-      var glows = document.querySelectorAll(".eye-tint");
-      glows.forEach(function (g) { g.classList.add("eye-tint--pulse"); });
-      setTimeout(function () {
-        glows.forEach(function (g) { g.classList.remove("eye-tint--pulse"); });
-      }, 900);
-    }
+  function eyeApplyStep() {
+    document.documentElement.style.setProperty("--eye-core", eyeSteps[eyeStep][0]);
   }
-  function eyeKick() { if (!eyeReduced) eyeShowNext(true); }
-  if (!eyeReduced) {
-    // brief beat of the original gold first, then the flashing starts
+  function eyeSchedule() {
     setTimeout(function () {
-      eyeShowNext(false);
-      (function eyeLoop() {
-        setTimeout(function () {
-          if (!document.hidden) eyeShowNext(false);
-          eyeLoop();
-        }, 750);
-      })();
-    }, 1200);
+      eyeStep = (eyeStep + 1) % eyeSteps.length;
+      if (!document.hidden) eyeApplyStep();
+      eyeSchedule();
+    }, eyeSteps[eyeStep][1]);
+  }
+  function eyeKick() {
+    if (eyeReduced) return;
+    eyeStep = 0;
+    eyeApplyStep();
+    var glows = document.querySelectorAll(".eye-tint");
+    glows.forEach(function (g) { g.classList.add("eye-tint--pulse"); });
+    setTimeout(function () {
+      glows.forEach(function (g) { g.classList.remove("eye-tint--pulse"); });
+    }, 900);
+  }
+  if (!eyeReduced) {
+    // brief beat of the original gold first, then the strobe pattern starts
+    setTimeout(function () { eyeApplyStep(); eyeSchedule(); }, 1200);
   }
 
   /* ---------- Theme: light / eye-friendly dark (choice remembered) ---------- */

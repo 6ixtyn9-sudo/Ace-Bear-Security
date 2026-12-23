@@ -193,7 +193,7 @@ input, textarea { caret-color: var(--accent); }
    artwork's gold eye (the eye shape itself recolours, no halo), colour via --eye-core (see main.js).
    Static gold in the artwork remains the no-JS / reduced-motion fallback. */
 @property --eye-core { syntax: "<color>"; inherits: true; initial-value: #B09437; }
-html { --eye-core: #B09437; transition: --eye-core 0.35s ease; }
+html { --eye-core: #B09437; transition: --eye-core 0.06s linear; }
 .eye-wrap { position: relative; display: block; line-height: 0; }
 .brand__markwrap { flex: none; }
 .about__markwrap { width: min(320px, 88%); margin: 0 auto 26px; }
