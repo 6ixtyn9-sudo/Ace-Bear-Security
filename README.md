@@ -29,7 +29,7 @@ These items need confirmed details from the business. Each is marked with an
 | # | Item | Where to change |
 |---|------|-----------------|
 | 1 | **Domain, confirmed: `absecurity.co.za` (GoDaddy)** | Canonical, Open Graph, JSON-LD, `robots.txt`, `sitemap.xml`, the enquiry email and the `CNAME` file were all updated to `absecurity.co.za` on 22 Dec 2026. DNS steps for GoDaddy are under "Putting it live" below. |
-| 2 | **Email address, still to create (TBC)** | The form is addressed to the placeholder `enquiries@absecurity.co.za`. Create that mailbox (or a forwarding rule to a mailbox you read) in GoDaddy under Email, then it works for real. The address appears in the Contact section & footer of `index.html`, **and** `CONTACT_EMAIL` at the top of `js/main.js`, keep both the same. |
+| 2 | **Email address, still to create (TBC)** | The form is addressed to the placeholder `enquiries@absecurity.co.za`. Create that mailbox (or a forwarding rule to a mailbox you read) in GoDaddy under Email, then it works for real. The address appears in the Contact section & footer of `index.html`, **and** `CONTACT_EMAIL` at the top of `assets/js/main.js`, keep both the same. |
 | 3 | **Phone / WhatsApp number, not yet (owner confirmed)** | No number is published yet, by design. The site says "include your number in the form and we will call you back". Add the number in the Contact section of `index.html` (marked `OWNER:`) when the line is ready. |
 | 4 | **Connect the enquiry form properly** | See "Enquiry form" below. Out of the box it opens the visitor's email app addressed to the business. |
 | 5 | **Replace the illustrative duty frames with your own** | The About gallery shows three AI-generated illustrative frames (suited formation walk led by a woman operative, K9 handler at a gate at dusk, event entrance officer — see Photography note below) so visitors can *see* the form of the work. They are **not** Ace Bear personnel. Replace each file in `assets/img/` (same filenames; keep the `-640.jpg` phone-size derivatives in step) with Ace Bear's own assignment photographs, taken with client/venue permission, as they become available. |
@@ -47,7 +47,7 @@ which is all a client needs to verify the business.
 
 ## Enquiry form
 
-`js/main.js` contains two clearly marked settings at the top:
+`assets/js/main.js` contains two clearly marked settings at the top:
 
 - `CONTACT_EMAIL`, where enquiries are addressed.
 - `FORM_ENDPOINT`, optional. Leave it blank and submitting the form opens the
@@ -121,8 +121,8 @@ Upload the contents of this folder (everything except `.git/`) to the domain's
 | File | What it controls |
 |------|------------------|
 | `index.html` | All text, sections, services, FAQ, contact details, SEO/social tags |
-| `css/styles.css` | Colours, type, layout. Brand colours are CSS variables at the top (`--navy`, `--paper`, `--gold`…) |
-| `js/main.js` | Mobile menu, FAQ accordion, scroll reveal, enquiry form. Page also works with JS switched off |
+| `assets/css/styles.css` | Colours, type, layout. Brand colours are CSS variables at the top (`--navy`, `--paper`, `--gold`…) |
+| `assets/js/main.js` | Mobile menu, FAQ accordion, scroll reveal, enquiry form. Page also works with JS switched off |
 | `assets/logo/` | Logo files in both colour versions, the bear mark, favicons. `ace-bear-original.jpg` (in `assets/brand/`) is the untouched uploaded artwork |
 | `assets/img/` | `personnel-1-suited-detail.jpg`, `personnel-2-k9-handlers.jpg`, `personnel-3-event-entrance.jpg` (About gallery, AI-generated illustrative duty frames plus `-640.jpg` phone-size derivatives — see Photography note below), `og-image.jpg` (social sharing image: bear emblem on navy) |
 | `404.html` | The "page not found" page |
@@ -131,7 +131,7 @@ Upload the contents of this folder (everything except `.git/`) to the domain's
 To change the logo later: replace `assets/brand/ace-bear-original.jpg` with the new
 artwork on white, re-run the transparency conversion (white → transparent, navy kept,
 orange eye kept), and drop the results over the PNGs in `assets/logo/` using the same
-filenames. Website colours in `css/styles.css` are grayscale (the `--navy`/`--gold` variable
+filenames. Website colours in `assets/css/styles.css` are grayscale (the `--navy`/`--gold` variable
 names are legacy, their values are now black/gray tones); the logo artwork itself
 remains navy `#0f233c` with the orange eye.
 
