@@ -26,12 +26,13 @@
 
   /* ---------- Bear eye: emergency-light flashing (boss's request) ----------
      The eye shape itself strobes like transit emergency lights: double-flash
-     bursts alternating red / blue with dark gaps between (the baked gold eye
-     shows through in the gaps). One slow beat of gold on load, then flashing.
+     bursts alternating red / blue with dark-lens gaps between. One slow beat
+     of gold on load, then flashing. (No baked gold in the logo files anymore —
+     the eye shape itself carries all states: gold static, dark off, red/blue on.)
      Paused while the tab is hidden; completely off for reduced-motion
      visitors (static gold eye). Day/night toggle restarts the pattern at a
      red burst with a gentle flare. */
-  var EYE_RED = "#FF2D20", EYE_BLUE = "#2B6BFF", EYE_OFF = "rgba(0,0,0,0)";
+  var EYE_RED = "#FF2D20", EYE_BLUE = "#2B6BFF", EYE_OFF = "#11151C"; // off = dark lens
   var eyeSteps = [
     [EYE_RED, 140], [EYE_OFF, 160], [EYE_RED, 140], [EYE_OFF, 400],
     [EYE_BLUE, 140], [EYE_OFF, 160], [EYE_BLUE, 140], [EYE_OFF, 400]
