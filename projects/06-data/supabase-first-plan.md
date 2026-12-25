@@ -37,13 +37,19 @@ one state, which is what makes the one-minute umbrella answer honest.
 
 - POPIA: handler/custodian personal info processed for programme purpose,
   minimal fields, access logged.
+- Region & transfer: document the Supabase project region at signup and
+  the POPIA s72 cross-border basis; never claim data stays in South
+  Africa unless hosted locally. Information Officer registered with the
+  Information Regulator before processing at scale; processor terms on
+  file; breach procedure written.
 - Working-dog locations are operationally sensitive: region-level only
   outside the association; exact addresses restricted to association
   admins + supervisor.
 - WhatsApp/Telegram: content-free pings only ("new litter logged",
   "assessment Friday") — never names+locations, never outcomes.
 - Weekly encrypted export/backup; deletion = status change, never row
-  deletion (ledger integrity mirrors dog-ledger.csv rule).
+  deletion (ledger integrity mirrors dog-ledger.csv rule). Restore test
+  before launch and after schema changes [DECIDE cadence].
 
 ## Build order
 

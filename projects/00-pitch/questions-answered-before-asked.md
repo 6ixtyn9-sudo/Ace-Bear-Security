@@ -2,11 +2,14 @@
 
 ## Problem (open every approach with this)
 
-- The West Rand has effectively no K9 industry: few professional handlers,
-  no breeding-for-service pipeline, no custodian infrastructure.
-- The police service chronically lacks suitable working dogs and relies on
-  ad-hoc sourcing. It takes what it takes, on its own assessment — and
-  rejects the rest back to nobody in particular.
+- Private security already uses dogs locally, but the West Rand has no
+  breeding-for-service pipeline: no health-panelled prospect breeding,
+  no custodian raising infrastructure for service prospects, no funded
+  honest exits.
+- The police service publicly appeals for donated dogs (Roodeplaat
+  donation channel) because suitable working dogs are scarce. It
+  examines, selects and trains on its own assessment — and dogs it
+  declines need a funded honest pathway, not ad-hoc disposal.
 - Guide-Dogs-style raising works for the public, but service prospects need
   real work, real handlers and professional facilities while they mature.
 
@@ -30,7 +33,7 @@ nationally breed by breed and region by region.
 1. No guaranteed acceptance, numbers or dates on the service's behalf.
 2. No official-service endorsement or branding is claimed or implied.
 3. Acceptance depends on genetics, health, temperament and the service's
-   training capacity — honest exits are budgeted, not hidden.
+   training capacity — honest exits carry their own budget lines (03-funders), not hidden.
 4. Early-stage: registration, quotes and trainer programme are being built
    in parallel; funders are asked for staged, milestone-based support.
 
@@ -44,11 +47,14 @@ alone if its region or breed no longer needs it.
 | Objection | Answer | Mitigation / proof |
 |---|---|---|
 | "You guarantee police will take them?" | No — service selects and trains; we present for assessment | Written into every agreement and pitch; exit pathway funded |
-| "Why not just buy trained dogs?" | Purchase gives no pipeline; breeding+custodian raising builds regional capacity | Cost-per-accepted tracked vs R100k target |
+| "Why not just buy trained dogs?" | Purchase gives no pipeline; breeding+custodian raising builds regional capacity | Actual cost per accepted published per cohort; under-R100k/accepted is an internal discipline metric, re-issued after quotes |
 | "Custodian companies will just use free dogs commercially" | Dogs are Association-owned; approved work only, hours/rest capped, inspections | Custodian agreement clauses 4-6, 9; independent assessor |
 | "Who pays when a dog is injured/rejected?" | Matrix agreed upfront; emergency vet authority + notification | Agreement clause 7; insurance broker to settle scope |
 | "Trainers are scarce" | Agreed — Senior K9 Training Adviser programme + train-the-trainer from day one | Senior K9 Training Adviser visit deliverables; understudy trainers [DECIDE names] |
 | "Is this an official police programme?" | No — unofficial pilot, standards liaison only | No logos/endorsement language anywhere |
 | "What if a breed association fails?" | Separate entity, funds, ledger, gene pool; winds up alone | Umbrella is switchboard only, no genetics vote |
 | "What do we get as funder?" | Quarterly cohort reporting, cost-per-accepted, visits, welfare audit | Sponsor protocol; restricted-purpose agreements |
+| "Why breed more dogs while shelters are full?" | Purpose-bred for the documented service shortage via the donation channel; every dog health-panelled, assessed and exited to a funded pathway | Standards above minimums; inspection invited; no breeding without funded exits |
+| "Who really pays for custodian raising?" | Custodian contribution is quantified in-kind co-funding at market rates; Association funds panel, assessments, support package and exits | Annual report shows in-kind value; conflicts register for related-party custodians |
+| "What if a cohort accepts zero dogs?" | Planned for in writing: sponsor agreement states the possibility before money moves; reporting is portfolio-level | Acceptance planned at 25–35% with published zero-accepted scenario (03-funders) |
 | "SPCA on board?" | National structures were approached (April local referral); inspection process requested, endorsement never claimed | 04-spca-national pack |

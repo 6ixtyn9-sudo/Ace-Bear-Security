@@ -56,21 +56,31 @@
    Monthly documented claims cadence [DECIDE days].
 8. **Insurance & risk.** Third-party liability while working (custodian's
    policy), dog injury/death/escape notification same day, incident form.
-   Broker to confirm structure [DECIDE].
+   Broker to confirm structure [DECIDE] (retail pet policies typically exclude breeding/birthing — correct commercial instrument confirmed in writing before placements).
 9. **Inspections.** Monthly supervisor visit (scorecard), announced +
    unannounced welfare inspections, vet record access, daily dog log
-   kept by custodian. Refusal of checks = termination event.
+   kept by custodian. Refusal of checks = termination event. Before placement, facility
+   permissions verified: municipal keeping/kennel-use permission for
+   the premises (by-law/zoning per municipality) and the Performing
+   Animals Protection Act licence route for guarding-animal use, as
+   confirmed by counsel.
 10. **Assessment & presentation.** Independent assessor (never custodian's
     own trainer) at 8 weeks / 6 months / pre-handover per standards.
     Association presents dog; service decides solely. Association arranges
-    transport, vet clearance and handover paperwork [form ref DECIDE].
+    transport, vet clearance and handover paperwork [form ref DECIDE]. Assessor fixed fee unrelated to outcomes, against a published rubric, dual sign-off per gate result.
 11. **Exit pathways (in order).** (a) Service accepts → handover.
     (b) Service declines → Association assessment of options: continued
     custodian placement by agreement, custodian application to retain
     under a separate private agreement (not automatic), or approved
     rehoming. Rescue first-refusal applies. No breeding ever by custodian.
+    Exit holding, sterilisation and rehoming are Association-funded
+    budget lines (03-funders); custodian duty of care continues until
+    documented transfer [timeline DECIDE days].
 12. **Prohibitions.** No breeding/sterilisation contrary to breed schedule
-    [per-breed timing per standards]; no punishment training; no euthanasia
+    [per-breed timing per standards]; no punishment training; no bite work, detection training, load/stair
+    work or operational deployment before written age ceilings (vet +
+    Senior K9 Training Adviser) [DECIDE ceilings] — exposure,
+    socialisation and obedience within ceilings only, logged; no euthanasia
     except vet-certified incurable suffering; no public claims that the dog
     is a police/service dog before handover; no use of Association/service
     logos without permission.
