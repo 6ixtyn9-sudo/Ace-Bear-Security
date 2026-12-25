@@ -96,6 +96,11 @@ Cross-repo findings:
   BS mark-light ?v=1) — record Gate-1 counts per repo, every task.
 - **X6** Structural drift exists (e.g. .github/ only on WRRA) — verify
   intent and align deliberately.
+- **X7** All three live sites self-describe as "non-profit association" —
+  no NPC/NPO filed yet, and the desk rule is registration letters never
+  implied early. Align site status wording to "association in formation —
+  not yet registered" before any funder approach (Founder-approved site
+  edit, then refresh this table's md5s).
 
 Reading order: this README → per-association
 standards/cost-model/scorecard/playbook/ledgers → live sites at phone
