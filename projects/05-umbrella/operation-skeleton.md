@@ -33,6 +33,24 @@
 | Regional | Playbook replicated per region/breed association | Local custodians + fiduciaries + funding in that region |
 | National | Umbrella switchboard serving all regional associations | Formal adoption/funding per region; never promised centrally |
 
+## Horizons (short / medium / long — flow numbers in 03-funders)
+
+- **Short (Year 0–1, gates G0–G1):** entities filed, counsel
+  templates, panelled founding dams (5+/breed [DECIDE]), assessor
+  contracted, first litters only after gates pass. No dog outcomes
+  exist yet — funders buy formation (Tranche T0), nothing else.
+- **Medium (Years 1–3):** pilot flow grows 15 → 30 active dams
+  programme-wide (1 litter/dam/yr); first presentations from ~month
+  18 (intake window 9mo–3yr); real acceptance data replaces the
+  25–35% planning range and quotes replace pending budget lines.
+  Breed order follows the written demand confirmation [DECIDE].
+- **Long (Years 3–10+):** scale active dams to the flow the chosen
+  500-target definition demands (03-funders table); replacement
+  panelled dams bought every year (~active dams ÷ 5); custodian
+  places grow with flow (≈7.5 places per active dam). Replication
+  to new regions/breeds only on audited per-breed results — never
+  ahead of acceptance data.
+
 ## The one-minute police answer (from the register, always in 3 buckets)
 
 1. **Available now for assessment:** breed, count, ages, location region
