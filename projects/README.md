@@ -32,6 +32,10 @@ This desk is the durable record. Decisions already taken by the Founder:
 - **Funders:** mines CSI first, Gift of the Givers next; Founder approaches
   personally (call → email intent → meeting → close); amounts derived in
   `03-funders/`, re-issued once quotes validate.
+- **Whole picture:** the three association repos have separate live
+  state (hashes, ledgers, standards deltas) mapped in
+  `08-repository-map/whole-picture.md` — pull sources, never rely on
+  copies in this repo.
 - **Names rule:** no personal names in this desk until the person has
   committed — roles only (Founder, Investor, Senior K9 Training Adviser,
   Liaison Officer). Organisations named as targets are not commitments.
@@ -70,7 +74,10 @@ details, handler details or assessment outcomes on public pages.
   national), the one-minute police answer, switchboard-not-boss rules
 - `06-data/supabase-first-plan.md` — Supabase from day one: entities, access
   layers, POPIA/location security, WhatsApp-pings-only rule
-- `07-outreach-research/linkedin-and-contacts.md` — public-information
+- `07-outreach-research/linkedin-and-contacts.md`
+- `08-repository-map/whole-picture.md` — all three association repos:
+  live hashes, ledgers, standards deltas, cross-repo findings X1-X6.
+  REVIEWING AGENTS: read this before reviewing anything. — public-information
   research protocol, Founder's LinkedIn polish checklist, contact-log fields
 
 ## How other agents contribute (red-team protocol)
