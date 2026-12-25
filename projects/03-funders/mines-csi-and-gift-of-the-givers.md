@@ -91,9 +91,16 @@ litters at 1 litter per active dam per year.
 | 35% | 2.1 | 238 | 15.9 | 7.9 | 5.3 |
 | 50% (not evidenced) | 3.0 | 167 | 11.1 | 5.6 | 3.7 |
 
+Years assume the full dam pool is active from Year 1 at steady state.
+The desk's own medium horizon (15 → 30 dams across Years 1–3) means
+real calendars run longer: on a 15→30 ramp, 500 accepted at 30% ≈ 278
+litters ≈ 9.8 years, against 9.3 at a flat 30-dam pool.
+
 500 **presented** at 3/litter = 167 litters (11.1 / 5.6 / 3.7 years at
-15 / 30 / 45 dams) — reached roughly 2–3× sooner than 500 accepted at
-realistic rates. What "500" means (cumulative accepted, cumulative
+15 / 30 / 45 dams) — reached 2.0× sooner than 500 accepted at 25% (333 litters), 1.7× at
+the 30% planning anchor (278) and 3.3× at 15% (556). The presented
+head-start shrinks as acceptance rises, so presented counts are never
+sold as progress toward accepted counts. What "500" means (cumulative accepted, cumulative
 presented, or dogs in service at once) is a Founder decision before
 any scale fundraising [DECIDE target definition].
 
@@ -132,11 +139,20 @@ any scale fundraising [DECIDE target definition].
   preferred breeds publicly listed include German Shepherd, Belgian
   Shepherd, Labrador, Rottweiler, Bloodhound, Border Collie, Jack
   Russell and Dutch Shepherd. SAPS sources dogs via its own breeding,
-  donations (unconditional, service-assessed) and purchase contracts
-  — a reported 2022 contract was ≈R26m over 3 years across 4
-  contractors. [RESEARCH via Liaison Officer: current contract
-  value, breed/age specs and cadence — no tender value is quoted
-  externally until confirmed.]
+  donations (unconditional, service-assessed) and purchase contracts.
+  Parliamentary reply NW765 (pmg.org.za/committee-question/36412,
+  20 Mar 2026): R25m allocated to dog procurement over five financial
+  years on contract 19/1/9/1/13 TP(21); 291 local + 20 international
+  dogs procured since inception; "most of the dogs were deemed
+  unsuitable upon assessments" — official confirmation that even
+  supplier-presented dogs mostly fail, which supports the 25–35%
+  planning band and budgeted honest exits; parvovirus outbreaks at the
+  SAPS breeding centre (Sept 2019, July 2020) deepened the backlog.
+  Companion reply NW1641 (pmg.org.za/committee-question/27709,
+  3 Jan 2025): 1,224 handlers / 679 dogs; ideal 96 K9 units vs 93
+  current. [RESEARCH via Liaison Officer: current contract value,
+  breed/age specs and cadence — no tender value is quoted externally
+  until confirmed.]
 - **Total cost shape (no total quoted until quotes land):** litters ×
   re-issued cohort cost + dam lifetimes × acquisition + overhead ×
   years + kennel capex per site. Years shrink only with more active
