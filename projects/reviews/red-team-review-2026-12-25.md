@@ -172,7 +172,7 @@ Nothing external is presented as settled before its gate.
 
 ## Addendum 2026-12-25 — cross-repo findings (whole picture)
 
-See `projects/08-repository-map/whole-picture.md` for the dated repo
+See the "Whole picture" section in `projects/README.md` for the dated repo
 snapshot. Findings that only appear when all three association repos
 are read together:
 
