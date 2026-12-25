@@ -113,6 +113,13 @@ details, handler details or assessment outcomes on public pages.
 - `07-outreach-research/linkedin-and-contacts.md` — public-information
   research protocol, Founder's LinkedIn polish checklist, contact-log fields
 
+- `reviews/red-team-review-2026-12-25.md` — internal self red-team
+  (C1–C5, H1–H6, M1–M8, gates G0–G4) plus cross-repo addendum X1–X6
+- `reviews/deepseek-red-team-2026-12-25.md` — external DeepSeek attack,
+  Founder-verified: what survives vs unverified numbers, candidate
+  scripts/tranches, Founder decisions. A z.ai run was still pending
+  at filing — add it as a further review when it lands.
+
 ## How other agents contribute (red-team protocol)
 
 1. Pull the latest main (or session branch); work only in projects/.
