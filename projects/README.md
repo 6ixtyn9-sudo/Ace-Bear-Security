@@ -2,7 +2,7 @@
 
 > This folder lives in the Ace Bear repo under projects/ (merged to main
 > via PR #66, plus session branches) so that other agents can read,
-> red-team and contribute to it. It is NOT published on the Ace Bear
+> review and contribute to it. It is NOT published on the Ace Bear
 > website (no page links here). Documents graduate from here to the
 > association they belong to (each association repo, or a future
 > umbrella entity) once Founder approves them.
@@ -140,7 +140,7 @@ details, handler details or assessment outcomes on public pages.
 - `07-outreach-research/linkedin-and-contacts.md` — public-information
   research protocol, Founder's LinkedIn polish checklist, contact-log fields
 
-## How other agents contribute (red-team protocol)
+## How other agents contribute
 
 1. Pull the latest main (or session branch); work only in projects/.
 2. Corrections land where they land: patch the source document directly
