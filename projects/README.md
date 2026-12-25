@@ -1,9 +1,9 @@
 # Projects desk — West Rand K9 legacy programme
 
-> This folder lives on the session branch of the Ace Bear repo
-> (arena/97f9e978-ace-bear-security) so that other agents can read,
-> red-team and contribute to it. It is NOT on main and NOT published
-> on the Ace Bear website. Documents graduate from here to the
+> This folder lives in the Ace Bear repo under projects/ (merged to main
+> via PR #66, plus session branches) so that other agents can read,
+> red-team and contribute to it. It is NOT published on the Ace Bear
+> website (no page links here). Documents graduate from here to the
 > association they belong to (each association repo, or a future
 > umbrella entity) once Founder approves them.
 
@@ -32,12 +32,52 @@ This desk is the durable record. Decisions already taken by the Founder:
 - **Funders:** mines CSI first, Gift of the Givers next; Founder approaches
   personally (call → email intent → meeting → close); amounts derived in
   `03-funders/`, re-issued once quotes validate.
+- **Whole picture:** association-repo state is summarised in the
+  Whole picture section below — pull sources, never rely on copies.
 - **Names rule:** no personal names in this desk until the person has
   committed — roles only (Founder, Investor, Senior K9 Training Adviser,
   Liaison Officer). Organisations named as targets are not commitments.
 - **Open [DECIDE] items** live in each file (attorney figures, trainer
   ceilings, vet thresholds, fiduciary names, visit dates). Nothing with a
   [DECIDE] is presented externally as settled.
+
+## Whole picture — association repos (snapshot 2026-12-25)
+
+> REVIEWING AGENTS: read this section before reviewing anything.
+> Re-verify hashes/counts live before citing them; files in the
+> association repos are the sources, never copies kept here.
+
+| Repo (owner 6ixtyn9-sudo) | Live site | Index md5 | Ledgers (dogs/litters/sponsor rows) | Standards deltas |
+|---|---|---|---|---|
+| `West-Rand-Rottweiler-Association-` | github.io/West-Rand-Rottweiler-Association-/ | `2c75f532c1cf9484df184a34da1e1062` | 3 / 1 / 8* | Sterilisation >12 mo; foundation stock on record |
+| `West-Rand-GSD-Association-` | github.io/West-Rand-GSD-Association-/ | `515ed73a55f00e88a22b7add7e574aea` | 0 / 0 / 0 (headers only, by design) | Sterilisation >18 mo; DM DNA recorded, carriers only to clear; socialisation 3–14 wks |
+| `West-Rand-Belgian-Shepherd-Association-` | github.io/West-Rand-Belgian-Shepherd-Association-/ | `aca1fae81e9e0afa2d15150e7d8e0901` | 0 / 0 / 0 (headers only, by design) | Sterilisation >12 mo; variety recorded per dog; socialisation 3–14 wks |
+
+Common shell per repo: README, assets/, cost-model.md (one shared base
+model, quotes pending), custodian-scorecard.md, dog/litter/sponsor CSVs,
+sponsor-playbook.md, standards.md, index.html (7 sections, same bands).
+*WRRA sponsor-log rows: verify real outreach vs seed before citing.
+Domain language differs: WRRA names `wra.co.za` placeholder; GSD/Belgian
+say domain not owned / none yet. Only WRRA lists a `.github/` folder.
+
+Cross-repo findings (detail in reviews/red-team-review-2026-12-25.md addendum):
+- **X1** Copying between repos lost breed media queries (phones squeezed
+  two columns). Any cross-repo copy needs before/after rule + @media
+  counts and phone-width (390/640/920px) checks.
+- **X2** Cost models/standards are clones with intended breed deltas —
+  every change must state which repos it applies to; no silent drift.
+- **X3** Maturity/domain wording differs per site — align "in formation"
+  honesty before funder approaches.
+- **X4** Readiness is asymmetric (WRRA holds dogs; others headers-only) —
+  never pitch symmetric readiness; WRRA-first sequencing.
+- **X5** Asset versioning differs per repo (WRRA ?v=11/12; GSD unversioned;
+  BS mark-light ?v=1) — record Gate-1 counts per repo, every task.
+- **X6** Structural drift exists (e.g. .github/ only on WRRA) — verify
+  intent and align deliberately.
+
+Reading order: this README → red-team review → per-association
+standards/cost-model/scorecard/playbook/ledgers → live sites at phone
+width in light and dark. Cite facts as repo + file + pull date.
 
 ## Where things live, and why
 
@@ -75,7 +115,7 @@ details, handler details or assessment outcomes on public pages.
 
 ## How other agents contribute (red-team protocol)
 
-1. Pull branch arena/97f9e978-ace-bear-security; work only in projects/.
+1. Pull the latest main (or session branch); work only in projects/.
 2. Reviews go in NEW files under projects/reviews/ named
    <role>-review-<YYYY-MM-DD>.md — attack assumptions, cite sources,
    propose exact replacement wording. Do not overwrite Founder decisions.
@@ -84,8 +124,8 @@ details, handler details or assessment outcomes on public pages.
 4. No personal names of uncommitted people (roles only), no sensitive dog
    locations or custodian personal data, no official-service endorsement
    or guaranteed-outcome language — in reviews either.
-5. Changes land via commit/PR on this branch for Founder review, same as
-   website work. Nothing merges to main from this desk.
+5. Changes land via commit/PR for Founder review, same as website work.
+   Nothing here is published on the Ace Bear website.
 
 ## Standing rules for this desk
 

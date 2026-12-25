@@ -169,3 +169,27 @@ G2 Direction: SPCA national process confirmed; service parameters note (C2).
 G3 Money: breed-adjusted budgets re-issued; mines/Gift asks with gate pack.
 G4 Partners: custodian agreements signed (post-C3/C4), first placements.
 Nothing external is presented as settled before its gate.
+
+## Addendum 2026-12-25 — cross-repo findings (whole picture)
+
+See the "Whole picture" section in `projects/README.md` for the dated repo
+snapshot. Findings that only appear when all three association repos
+are read together:
+
+- **X1 (new, high):** cross-repo copying lost the breed stacking media
+  queries on WRRA/GSD phones — proof that template transplants need
+  rule/media counts and phone-width simulation. The fix is live on both
+  (WRRA `2c75f532...`, GSD `515ed73a...`).
+- **X2:** cost models are clones; standards share a spine with intended
+  breed deltas (sterilisation >12mo WRRA/BS vs >18mo GSD; DM DNA in GSD;
+  variety recording in Belgian). No master-template ownership stated.
+- **X3:** domain/maturity language differs per site (WRRA names a domain
+  path; GSD/Belgian say not owned/none yet). Align before funder asks.
+- **X4:** ledgers prove asymmetry: WRRA holds foundation-dog rows;
+  GSD/Belgian headers-only by design. Never pitch symmetric readiness.
+- **X5:** asset versioning conventions differ per repo; Gate-1 counts
+  per repo remain mandatory (theme keys are now per-site and fixed).
+- **X6:** only WRRA's repo listing shows `.github/` — verify intent.
+
+These upgrade M1/M6 from observations to evidence and add a standing
+rule: no cross-repo copy without a before/after rule-and-media diff.
