@@ -75,6 +75,73 @@ pause an entity after two consecutive litters with <4 alive at 8wk;
 freeze spending on any unresolved welfare finding; umbrella halts
 spending with <60 days runway and no approved tranche.
 
+## Long-term flow arithmetic (dog counts — costs re-issued after quotes)
+
+Planning unit: one litter = 6 puppies alive/assessed. Dogs are
+**presented** (reach pre-handover, planning figure 3/litter [DECIDE
+gate survival]) and separately **accepted** (service takes them) —
+presented is never quoted as accepted. Years below count from first
+litters at 1 litter per active dam per year.
+
+| Acceptance of assessed | Accepted / litter | Litters to 500 accepted | Years at 15 active dams | Years at 30 | Years at 45 |
+|---|---:|---:|---:|---:|---:|
+| 15% | 0.9 | 556 | 37.0 | 18.5 | 12.3 |
+| 25% | 1.5 | 333 | 22.2 | 11.1 | 7.4 |
+| 30% | 1.8 | 278 | 18.5 | 9.3 | 6.2 |
+| 35% | 2.1 | 238 | 15.9 | 7.9 | 5.3 |
+| 50% (not evidenced) | 3.0 | 167 | 11.1 | 5.6 | 3.7 |
+
+500 **presented** at 3/litter = 167 litters (11.1 / 5.6 / 3.7 years at
+15 / 30 / 45 dams) — reached roughly 2–3× sooner than 500 accepted at
+realistic rates. What "500" means (cumulative accepted, cumulative
+presented, or dogs in service at once) is a Founder decision before
+any scale fundraising [DECIDE target definition].
+
+- **Females:** first litter at ≥24 months once fully panelled
+  (founding dams are bought as panelled adults, so first litters fall
+  in Year 1; home-grown replacements breed 2+ years after birth).
+  Planning interval: 1 litter/dam/year (63-day gestation + 10 weeks
+  with dam + recovery). Planning career: ~5 litters to retirement at
+  ~7 years [DECIDE vet confirms dam frequency/retirement; standards
+  cap sires at ≤3 litters/sire/year]. Dam lifetimes needed for 500
+  accepted = litters ÷ 5 (48–67 at 35–25%). **Purchases:** initial
+  pool + replacements ≈ active dams ÷ 5 bought per year (panelled
+  adults, quoted at re-issue).
+- **Kennels & places:** one breeding/whelping site per breed (3
+  sites, each housing that breed's dams; own facility vs
+  custodian-hosted [DECIDE]). Custodian *places* at steady flow ≈
+  litters/year × 6 × average stay (~1.25 yr, 10wk placement → 9mo–3yr
+  presentation window): 30 litters/yr ≈ 225 places across custodian
+  companies and vetted homes — places are largely existing custodian
+  facilities/homes, not association purchases; upgrades are capex
+  lines per facility at re-issue.
+- **Steady state:** if 500 means dogs in service at once (~6-year
+  working life [DECIDE]), the programme must replace ~83 accepted
+  dogs/year forever: 40–56 litters/year at 35–25% acceptance, i.e.
+  that many active dams and ~8–11 replacement purchases/year.
+- **Scale lever (reduce the years):** years ∝ 1/active dams. Many
+  custodian companies remove the *places* constraint (10-kennel
+  modules per site, 01 schedule); binding constraints then become
+  dam-pool capital, assessor gate throughput (3 gate events per
+  litter) and trainer capacity. At 60 active dams: 500 accepted
+  ≈4.6 years at 30% (5.6 years at 25%); places ≈450 distributed
+  across sites.
+- **Market context (public record — verify current):** SAPS stated
+  Feb 2026 that ~500 dogs are required to capacitate K9 units
+  nationally (679 police dogs / 1,224 handlers recorded Jan 2025);
+  preferred breeds publicly listed include German Shepherd, Belgian
+  Shepherd, Labrador, Rottweiler, Bloodhound, Border Collie, Jack
+  Russell and Dutch Shepherd. SAPS sources dogs via its own breeding,
+  donations (unconditional, service-assessed) and purchase contracts
+  — a reported 2022 contract was ≈R26m over 3 years across 4
+  contractors. [RESEARCH via Liaison Officer: current contract
+  value, breed/age specs and cadence — no tender value is quoted
+  externally until confirmed.]
+- **Total cost shape (no total quoted until quotes land):** litters ×
+  re-issued cohort cost + dam lifetimes × acquisition + overhead ×
+  years + kennel capex per site. Years shrink only with more active
+  dams or higher *proven* acceptance — both cost money up front.
+
 ## Mines first — research tasks before any approach
 
 Candidate West Rand mining houses to research (verify current CSI focus,
