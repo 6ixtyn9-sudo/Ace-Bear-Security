@@ -47,7 +47,10 @@
 - **Long (Years 3–10+):** scale active dams to the flow the chosen
   500-target definition demands (03-funders table); replacement
   panelled dams bought every year (~active dams ÷ 5); custodian
-  places grow with flow (≈7.5 places per active dam). Replication
+  places grow with flow (≈7.5 places per active dam). Custodian
+  companies are recruited across the West Rand in parallel (07 sweep)
+  so places never gate dam numbers; 10-kennel modules (01 schedule)
+  are built at companies without kennels. Replication
   to new regions/breeds only on audited per-breed results — never
   ahead of acceptance data.
 

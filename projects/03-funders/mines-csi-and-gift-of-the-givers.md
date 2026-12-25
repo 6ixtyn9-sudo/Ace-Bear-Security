@@ -119,6 +119,24 @@ any scale fundraising [DECIDE target definition].
   working life [DECIDE]), the programme must replace ~83 accepted
   dogs/year forever: 40–56 litters/year at 35–25% acceptance, i.e.
   that many active dams and ~8–11 replacement purchases/year.
+- **Scale lever (reduce the years):** years ∝ 1/active dams. Many
+  custodian companies remove the *places* constraint (10-kennel
+  modules per site, 01 schedule); binding constraints then become
+  dam-pool capital, assessor gate throughput (3 gate events per
+  litter) and trainer capacity. At 60 active dams: 500 accepted
+  ≈4.6 years at 30% (5.6 years at 25%); places ≈450 distributed
+  across sites.
+- **Market context (public record — verify current):** SAPS stated
+  Feb 2026 that ~500 dogs are required to capacitate K9 units
+  nationally (679 police dogs / 1,224 handlers recorded Jan 2025);
+  preferred breeds publicly listed include German Shepherd, Belgian
+  Shepherd, Labrador, Rottweiler, Bloodhound, Border Collie, Jack
+  Russell and Dutch Shepherd. SAPS sources dogs via its own breeding,
+  donations (unconditional, service-assessed) and purchase contracts
+  — a reported 2022 contract was ≈R26m over 3 years across 4
+  contractors. [RESEARCH via Liaison Officer: current contract
+  value, breed/age specs and cadence — no tender value is quoted
+  externally until confirmed.]
 - **Total cost shape (no total quoted until quotes land):** litters ×
   re-issued cohort cost + dam lifetimes × acquisition + overhead ×
   years + kennel capex per site. Years shrink only with more active

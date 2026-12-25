@@ -95,6 +95,45 @@
     both parties + witness; schedules: dog, handler(s), facility checklist,
     cost matrix, incident form, assessment scorecard reference.
 
+## Facility minimum standard — kennel schedule (custodian sites)
+
+Statutory floor first: Performing Animals Protection Act facility
+licensing (approved site plan, fencing/access control, adequate space,
+enrichment, feed/water, shelter, isolation for sick animals, responsible
+vet, pest control, feed storage) and PSIRA training-centre kennel
+minimums (1,800 × 1,500 × 1,300 mm per dog, drainage, ventilation,
+water access). Where a custodian has no kennels, the programme standard
+below is the build/upgrade spec — capex quoted per site at re-issue
+(03-funders). [DECIDE vet + Senior K9 Training Adviser confirm programme
+minimums before any capex is committed.]
+
+Per dog (large breed, adolescent → adult):
+- Sleeping kennel: ≥1.8 × 1.5 m, ceiling ≥1.8 m, raised dry bedding
+  platform, draught-free at bedding level, shade plus sun access.
+- Attached run: ≥3.6 × 1.8 m (toileting away from sleeping area, room
+  to move); total ≥9 m² per dog. Fencing ≥1.8 m mesh with dig-proof
+  apron/skirt.
+- Floors: sealed washable concrete, non-slip, falling to a drain
+  outside the sleeping area; no earth sleeping surfaces.
+- Materials: rendered masonry or steel-panel kennels; insulated roof
+  for Highveld heat/frost; shade over runs; ventilation without
+  draughts at bedding level; chew-resistant, rot-proof construction.
+- Water point per block; dry lockable feed store; waste removal and
+  disinfection routine; documented pest-control programme.
+- Safety: double-gate entry porch per kennel block; secure latches;
+  solid lower partitions between dogs (no fence-fighting).
+- Per facility: ≥1 isolation kennel (sick animals / new arrivals for a
+  vet-directed period). Whelping only at breeding sites, never at
+  custodian sites.
+- Daily exercise out of kennel within agreement ceilings; enrichment
+  provided and logged.
+
+Standard build module = **10 kennels** (one block, 10 places), so
+places scale across many companies: F30 flow ≈225 places ≈23 modules
+distributed across sites, or larger blocks at fewer sites [site plan
+per custodian]. Existing kennels are scored against this schedule —
+upgrade capex is quoted per facility, compliance never assumed.
+
 ## Attorney question list (feeds 03-funders legal pack)
 
 - Contracting capacity before NPC registration (founders/voluntary association)?
