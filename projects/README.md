@@ -145,7 +145,7 @@ details, handler details or assessment outcomes on public pages.
    sections; Founder approves before anything replaces a decision above.
 4. No personal names of uncommitted people (roles only), no sensitive dog
    locations or custodian personal data, no official-service endorsement
-   or guaranteed-outcome language — in reviews either.
+   or guaranteed-outcome language.
 5. Changes land via commit/PR for Founder review, same as website work.
    Nothing here is published on the Ace Bear website.
 
