@@ -17,18 +17,40 @@ This desk is the durable record. Decisions already taken by the Founder:
   handover; the police service alone selects and trains — dogs are
   *presented*, never promised. Rejected dogs exit honestly (budgeted).
 - **Start with three breeds** (Rottweiler, German Shepherd, Belgian
-  Shepherd — large followings, service-supported). Expansion breeds are
+  Shepherd — large followings; service breed demand/criteria confirmed
+  in writing via the Liaison Officer before incorporation order is
+  locked [DECIDE breed order]). Expansion breeds are
   blueprinted only, launched regionally when following + custodians exist.
 - **Separation:** each association separate funds, bank, ledger and gene
-  pool; any one can wind up without affecting others. Ace Bear is
-  arm's-length founder/mentor only — no Ace branding on associations.
+  pool; any one can wind up without affecting others. Ace Bear Security
+  is the Founder's private security company — not a nonprofit — and a
+  prospective custodian candidate on the same scorecard terms as any
+  other security company; it holds no association funds/assets, carries
+  no branding on associations, and related-party amounts are
+  market-rated in a conflicts register disclosed to funders.
 - **Umbrella:** switchboard + shared services only (one-minute register
   answer to the service/funders), no vote on genetics, no breed funds.
 - **Pilot:** West Rand first, designed to replicate nationally
-  (open recipe, locked kitchen). Registration runs ~6 months in parallel;
-  that is acceptable on a 1–3 year programme horizon.
-- **Data:** Supabase first (start-and-go signal); websites carry no
-  sensitive information, ever; messaging apps only for content-free pings.
+  (open recipe, locked kitchen). Registration (NPC → NPO → PBO → 18A) runs in
+  parallel and is presented as ranges — NPO ≈2 months, tax steps
+  application-dependent with no promised clock; acceptable on a 1–3
+  year horizon.
+- **Data:** Supabase first (start-and-go signal); project region and
+  POPIA s72 cross-border basis documented at signup (never claim local
+  hosting unless true), Information Officer registered, processor terms
+  on file; websites carry no sensitive information, ever; messaging
+  apps only for content-free pings.
+- **Gates (no external ask before its gate):** G0 legal stack (NPC/NPO
+  filed, PBO/18A applied, Information Officer registered, counsel
+  templates incl. the Performing Animals Protection Act licence route
+  for guarding-animal custodians mapped) → G1 genetic + demand base
+  (5+ unrelated founder females identified per breed [DECIDE], sire
+  criteria, written service donation-process/breed-demand note via
+  Liaison Officer, assessor contracted on a published rubric) → G2
+  first litter (8wk gate: alive count + clean welfare check) → G3
+  6-month gate → G4 presentation (outcome logged/reported, any
+  outcome) → G5 placement/audit (funded exits complete, follow-up
+  audit, independently reviewed financials). Stop-losses: 03-funders.
 - **Funders:** mines CSI first, Gift of the Givers next; Founder approaches
   personally (call → email intent → meeting → close); amounts derived in
   `03-funders/`, re-issued once quotes validate.
@@ -60,7 +82,7 @@ sponsor-playbook.md, standards.md, index.html (7 sections, same bands).
 Domain language differs: WRRA names `wra.co.za` placeholder; GSD/Belgian
 say domain not owned / none yet. Only WRRA lists a `.github/` folder.
 
-Cross-repo findings (detail in reviews/red-team-review-2026-12-25.md addendum):
+Cross-repo findings:
 - **X1** Copying between repos lost breed media queries (phones squeezed
   two columns). Any cross-repo copy needs before/after rule + @media
   counts and phone-width (390/640/920px) checks.
@@ -69,13 +91,13 @@ Cross-repo findings (detail in reviews/red-team-review-2026-12-25.md addendum):
 - **X3** Maturity/domain wording differs per site — align "in formation"
   honesty before funder approaches.
 - **X4** Readiness is asymmetric (WRRA holds dogs; others headers-only) —
-  never pitch symmetric readiness; WRRA-first sequencing.
+  never pitch symmetric readiness; incorporation order follows written demand confirmation [DECIDE], not ledger readiness alone.
 - **X5** Asset versioning differs per repo (WRRA ?v=11/12; GSD unversioned;
   BS mark-light ?v=1) — record Gate-1 counts per repo, every task.
 - **X6** Structural drift exists (e.g. .github/ only on WRRA) — verify
   intent and align deliberately.
 
-Reading order: this README → red-team review → per-association
+Reading order: this README → per-association
 standards/cost-model/scorecard/playbook/ledgers → live sites at phone
 width in light and dark. Cite facts as repo + file + pull date.
 
@@ -116,14 +138,14 @@ details, handler details or assessment outcomes on public pages.
 ## How other agents contribute (red-team protocol)
 
 1. Pull the latest main (or session branch); work only in projects/.
-2. Reviews go in NEW files under projects/reviews/ named
-   <role>-review-<YYYY-MM-DD>.md — attack assumptions, cite sources,
-   propose exact replacement wording. Do not overwrite Founder decisions.
+2. Corrections land where they land: patch the source document directly
+   via commit/PR with sources cited — no review layers, no meta-documents,
+   no external names in the desk. Do not overwrite Founder decisions.
 3. Draft improvements may be proposed as separate files or clearly marked
    sections; Founder approves before anything replaces a decision above.
 4. No personal names of uncommitted people (roles only), no sensitive dog
    locations or custodian personal data, no official-service endorsement
-   or guaranteed-outcome language — in reviews either.
+   or guaranteed-outcome language.
 5. Changes land via commit/PR for Founder review, same as website work.
    Nothing here is published on the Ace Bear website.
 

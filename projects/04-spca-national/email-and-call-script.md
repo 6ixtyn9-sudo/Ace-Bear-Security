@@ -53,6 +53,7 @@ right person, and may I email you a short introduction?"
 | "National project = national office owns it" | Agree; pilot scope + replication design offered for their guidance |
 | "Local society handles its area" | Ask national to brief local in writing; offer joint visit |
 | "Send standards/agreements first" | Send pack; log date; follow up once after 7-10 days |
+| "Why breed while shelters are full?" | Purpose-bred for the documented service-dog shortage (public donation appeals); every dog health-panelled, independently assessed and exited via a funded pathway if declined — standards above minimums, inspection invited |
 | No response | One polite follow-up, then log and move on; retry via annual-report contacts |
 
 ## After contact

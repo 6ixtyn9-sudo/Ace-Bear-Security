@@ -14,9 +14,12 @@
   service and funders. Owns no dogs, holds no breed funds, casts no vote
   on genetics. Provides shared services (register, assessor panel
   coordination, bookkeeping, sponsor reporting) charged at cost.
-- **Ace Bear Security**: founder/mentor and one custodian company among
-  others (Ace Bear VIP). No branding on associations, no ownership of
-  programme assets. Arm's length, documented.
+- **Ace Bear Security**: the Founder's private security company and a
+  prospective custodian candidate on identical scorecard terms to any
+  other security company (Ace Bear VIP). It is not a nonprofit, holds
+  no association funds or programme assets, and carries no association
+  branding; related-party amounts are market-rated and disclosed in
+  the conflicts register.
 - Expansion breeds (Bloodhound, Labrador, Retrievers, Jack Russell —
   service interest expressed): blueprinted only. Launched regionally
   when a breed has local following + custodians + funding there.
@@ -26,7 +29,7 @@
 | Phase | Scope | Gate to next phase |
 |---|---|---|
 | Pilot-10 | 3 breeds, first litters, custodian companies + private track live in West Rand | Health panels clear; quotes ≥6/8; Senior K9 Training Adviser curriculum v1 signed off |
-| Pilot-100 | ~100 dogs through pipeline (born/placed/assessed cumulative) | Acceptance data real; cost-per-accepted under target; SPCA inspection done |
+| Pilot-100 | 100 cumulative dogs counted per dog in the register (born/placed/assessed, reported by rearing track) | Acceptance data real by track; actual cost-per-accepted published; funded exits complete; SPCA inspection done |
 | Regional | Playbook replicated per region/breed association | Local custodians + fiduciaries + funding in that region |
 | National | Umbrella switchboard serving all regional associations | Formal adoption/funding per region; never promised centrally |
 
@@ -36,7 +39,7 @@
    (no exact addresses), health-panel status.
 2. **Expected ready within 90 days:** breed, count, age band — labelled
    "expected", because assessment outcomes are the service's alone.
-3. **Pipeline behind them:** litters whelped/placed, custodian track split.
+3. **Pipeline behind them:** litters whelped/placed, custodian track split (company/private acceptance never pooled).
 Rule: the umbrella reports the pipeline; it never commits the service,
 and never commits numbers the register can't prove.
 
@@ -44,4 +47,4 @@ and never commits numbers the register can't prove.
 
 Standards, custodian agreements (both tracks), scorecard, assessor
 protocol, vet panel spec, ledger/supabase schema, sponsor protocol,
-SPCA-national engagement steps, registration sequence, launch checklist.
+SPCA-national engagement steps, registration sequence, conflicts register, launch checklist.
