@@ -46,6 +46,8 @@
    e.g. punishment devices, aversives]; named trained handler(s) only.
 6. **Handler competence.** Named handler(s) per dog; changes notified;
    handler turnover = re-approval event. Train-the-trainer pathway (Senior K9 Training Adviser).
+   Completion earns the programme Certificate of Competence on
+   assessor sign-off (see offer section).
 7. **Costs matrix.** Association: health panel, vaccinations/deworming per
    protocol, microchip, assessments, insurance premium [scope DECIDE],
    major vet above threshold [DECIDE rand]. Custodian: feed, bedding,
@@ -53,7 +55,9 @@
    Emergency vet: custodian may authorise life-saving care up to
    R[DECIDE] without prior approval, must notify within [DECIDE hours];
    non-emergency above threshold needs Association approval first.
-   Monthly documented claims cadence [DECIDE days].
+   Monthly documented claims cadence [DECIDE days]. No raising fee
+   is paid (see offer section); pre-approved assessment/vet travel
+   is reimbursed at cost against a logbook.
 8. **Insurance & risk.** Third-party liability while working (custodian's
    policy), dog injury/death/escape notification same day, incident form.
    Broker to confirm structure [DECIDE] (retail pet policies typically exclude breeding/birthing — correct commercial instrument confirmed in writing before placements).
@@ -94,6 +98,95 @@
 15. **Disputes & law.** Mediation then competent court; SA law; signed by
     both parties + witness; schedules: dog, handler(s), facility checklist,
     cost matrix, incident form, assessment scorecard reference.
+
+## The custodian offer — what custodians gain
+
+No raising fee is paid. Custodians contribute in kind (facilities,
+feed, handler labour, time) and that contribution is quantified at
+market rates in programme reporting, never treated as free
+(03-funders). Pre-approved travel to vet visits and assessments is
+reimbursed at cost from the logistics line — travel expenses only,
+not a fee for raising. In return, custodians gain:
+
+- **Certified handler skills.** Handlers who complete the supervised
+  raising programme earn a programme Certificate of Competence in
+  puppy raising and socialisation, signed off at the gates by the
+  independent assessor and recorded against the handler's name. It
+  is a skills record for future employment, issued by the
+  Association; it is not a PSIRA or SAPS qualification unless an
+  accredited partner agrees otherwise [DECIDE Senior K9 Training
+  Adviser confirms certificate wording/body before first issue].
+- **Facility value (Track A).** Sponsor-funded kennel upgrades made
+  to programme spec remain the company's asset. The Association
+  holds programme use of the module for the agreement term; the
+  improved facility stays with the company thereafter.
+- **First look at retained dogs.** A dog the service declines may
+  be retained by its custodian only under a separate private
+  agreement after Association assessment (clause 11) — never
+  automatic. Custodians who raised the dog know it best; that
+  history counts in the assessment, and nothing more.
+- **Audited reporting they can show clients.** Born/assessed/
+  presented/accepted outcomes, welfare inspections and in-kind
+  contribution values, reported per facility. Logo or name use
+  only by prior written permission (clause 12).
+
+## Skin in the game — contribution commitments
+
+Every custodian, company or private individual, signs a contribution
+schedule before the first dog is placed. Commitments are specific,
+dated and inspected like every other clause — goodwill is not a
+schedule.
+
+Track A (companies):
+
+- Kennel module(s) built or upgraded to Schedule A spec by
+  [DECIDE date], passed on scorecard before placement.
+- Named handler(s) + named deputy per dog; handlers attend the
+  train-the-trainer pathway [DECIDE cadence] and are assessed at
+  the same gates as the dogs.
+- Custodian carries, per costs matrix (clause 7): standard feed,
+  bedding and routine care, handler labour, facility running costs,
+  and transport of the dog to vet/assessment points within
+  [DECIDE radius]. Programme carries the clause-7 Association items.
+- Monthly documented reporting (clause 7 cadence) and open-door
+  inspections (clause 9). Refusal of checks = termination event.
+- Minimum commitment: [DECIDE term, e.g. one full raising cycle per
+  placed dog] and [DECIDE notice days] on withdrawal, with dog
+  welfare/handback duties until documented transfer (clauses 11/13).
+
+Track B (private individuals):
+
+- Home passed before placement: secure sleeping area, toileting
+  run/garden access, escape-proof fencing/gates equivalent to
+  clause 4, shade, water, and a vet-access plan within
+  [DECIDE distance]. Household capacity [DECIDE max dogs]; named
+  primary handler + named household backup handler.
+- Primary handler completes induction and the train-the-trainer
+  pathway before the second placement; first placement supervised
+  [DECIDE visit cadence above the clause 9 floor].
+- Daily care and socialisation logs (feeding, exercise, toilet,
+  socialisation exposures, vet events) submitted [DECIDE cadence];
+  monthly supervisor visit and unannounced welfare inspections
+  consented to in writing (clause 9).
+- Custodian carries, per costs matrix: feed, bedding and routine
+  care, handler time, home facility costs, and transport to
+  vet/assessment points within [DECIDE radius] (travel reimbursed
+  at cost, logbook required).
+- Time commitment stated in the schedule: [DECIDE structured
+  exercise/socialisation hours per day by age band, per adviser
+  curriculum]. A programme home is a workplace, not a foster pause.
+
+Both tracks:
+
+- No breeding, ever (clause 12). The Association owns every dog
+  until handover (clause 1).
+- Support-first ladder: minor scorecard findings get a written
+  fix-it plan with dates; repeated or welfare-critical findings
+  suspend placements; termination follows clause 13.
+- Contribution values (facilities, feed, labour, handlers' time)
+  are recorded per placement and published in aggregate in
+  programme reporting (03-funders). Skin in the game is counted,
+  not assumed.
 
 ## Facility minimum standard — kennel schedule (custodian sites)
 
