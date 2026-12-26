@@ -42,6 +42,10 @@ Contingency: 15% of operating lines held as a reserve per association
 [policy DECIDE]. Re-quote before each litter; vet/feed inflation
 assumption stated explicitly at re-issue [DECIDE %].
 
+Capital (new-build kennels, vehicles, equipment) is budgeted
+separately in `capex-and-vehicle-budget.md` — phased planning
+ranges, two quotes per line before commitment.
+
 Acceptance planning: 50% is not evidenced — plan on 25–35% until own
 data exists (published police-centre figure ≈30% into advanced
 training is the planning anchor). At 30% acceptance a 6-dog assessed
